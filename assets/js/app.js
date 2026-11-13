@@ -28,7 +28,7 @@
     let previousOverflow = null;
     let selectedProduct = null;
     let selectedQuantity = 1;
-    let renderedTypeGroup = null;
+    let renderedTypesKey = null;
     // Textos e selecoes do catalogo ficam juntos para facilitar a manutencao.
     // IDs ausentes nao criam produtos nem valores: essas selecoes ficam vazias.
     const catalogGroups = {
@@ -302,18 +302,16 @@
       return null;
     }
 
-    function matchesCatalogSelection(product) {
+    function matchesCatalogType(product, group, typeId) {
       if (product.available === false) return false;
-      // A pagina de pesquisa sempre mostra todos os matches do motor de busca.
-      if (isSearchPage || state.filter === 'all' || state.filter === 'todos') return true;
-      const settings = hasCatalogGroup(state.filter) ? catalogGroups[state.filter] : null;
+      const settings = hasCatalogGroup(group) ? catalogGroups[group] : null;
       if (!settings) return false;
-      const inGroup = state.filter === 'presentes' || productGroups(product).includes(state.filter);
+      const inGroup = group === 'presentes' || productGroups(product).includes(group);
       if (!inGroup) return false;
-      if (state.type === 'all') return true;
-      const type = settings.types.find(item => item.id === state.type);
+      if (typeId === 'all') return true;
+      const type = settings.types.find(item => item.id === typeId);
       if (!type) return true;
-      if (state.filter === 'presentes' && (type.minCents !== undefined || type.maxCents !== undefined)) {
+      if (group === 'presentes' && (type.minCents !== undefined || type.maxCents !== undefined)) {
         if (!canPurchase(product)) return false;
         const cents = Math.round(product.price * 100);
         return (type.minCents === undefined || cents >= type.minCents)
@@ -322,6 +320,13 @@
       const suppliedType = productType(product);
       if (suppliedType) return suppliedType === type.id;
       return (Array.isArray(type.ids) && type.ids.includes(product.id)) || Boolean(type.category && product.category === type.category);
+    }
+
+    function matchesCatalogSelection(product) {
+      if (product.available === false) return false;
+      // A pagina de pesquisa sempre mostra todos os matches do motor de busca.
+      if (isSearchPage || state.filter === 'all' || state.filter === 'todos') return true;
+      return matchesCatalogType(product, state.filter, state.type);
     }
 
     function renderCatalogControls() {
@@ -336,18 +341,23 @@
       }
       const target = $('catalog-type-filters');
       if (!target) return;
+      // A busca não muda quais linhas existem: contam todos os produtos ativos.
+      const visibleTypes = settings.types.filter(type => products.some(product => matchesCatalogType(product, group, type.id)));
+      if (state.type !== 'all' && !visibleTypes.some(type => type.id === state.type)) state.type = 'all';
+      target.hidden = visibleTypes.length === 0;
       target.setAttribute('role', 'group');
       target.setAttribute('aria-label', 'Filtrar ' + settings.eyebrow.toLowerCase());
-      if (renderedTypeGroup !== group || target.children.length !== settings.types.length) {
+      const typesKey = group + ':' + visibleTypes.map(type => type.id).join(',');
+      if (renderedTypesKey !== typesKey) {
         const fragment = document.createDocumentFragment();
-        settings.types.forEach(type => {
+        visibleTypes.forEach(type => {
           const button = element('button', 'catalog-type-button', type.label);
           button.type = 'button';
           button.dataset.typeFilter = type.id;
           fragment.append(button);
         });
         target.replaceChildren(fragment);
-        renderedTypeGroup = group;
+        renderedTypesKey = typesKey;
       }
       target.querySelectorAll('[data-type-filter]').forEach(button => {
         const active = button.dataset.typeFilter === state.type;
