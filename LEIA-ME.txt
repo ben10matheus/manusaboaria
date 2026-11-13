@@ -1,10 +1,9 @@
 MANU SABOARIA — SITE PRONTO PARA PUBLICAR
-Preparado em 15/10/2026. Atualizado em 30/10/2026 conforme Ajustes 3.pdf.
+Preparado em 15/10/2026. Atualizado em 13/11/2026 conforme Ajustes 4, Ajustes 5 e fichas de produtos.
 
-Esta pasta contém o site completo: 26 itens de catálogo, fotos de destaque,
-137 fotos preservadas da antiga galeria, sacola e pedidos pelo WhatsApp.
-Três itens do catálogo têm valor sob consulta. Hortifruti possui quatro
-consultas próprias na página Coleções Especiais, sem novos valores numéricos.
+Esta pasta contém o site completo. O catálogo atual tem 30 sabonetes com ficha,
+29 fotos originais e um item sem foto (Mel). Coleções Especiais mostra somente
+fichas disponíveis marcadas com Coleção especial: Sim; atualmente não há nenhuma.
 
 PASTA PRINCIPAL EM C:\manu
 
@@ -79,18 +78,16 @@ pela área de envio da página Deploys do projeto.
 
 4. ATUALIZAR PRODUTOS, PREÇOS E WHATSAPP
 
-O catálogo está em assets/js/products.js. Abra esse arquivo em um editor de
-texto ou código. Cada produto tem nome, preço, imagem, descrição e tamanho.
+O catálogo é gerado automaticamente pelas fichas DOCX da pasta privada
+Fichas dos produtos, ao lado de site. Não edite products.js manualmente.
+Inclua ou retire fichas dessa pasta; Disponível N/Não oculta o produto.
+S, Sim e Sob Consulta significam disponível. Valor define o preço.
+Coleção especial Sim também inclui o item na aba Coleções Especiais.
+Salve e feche o Word, depois use PUBLICAR-NO-GITHUB.cmd na pasta principal.
+O botão lê as fichas, atualiza as cópias locais e envia o commit ao GitHub.
+Para somente conferir localmente, use ATUALIZAR-CATALOGO.cmd.
+Os detalhes ficam em COMO-ATUALIZAR-PRODUTOS.txt, fora da pasta site.
 
-Exemplos de preço no arquivo:
-   price:15      corresponde a R$ 15,00
-   price:59.90   corresponde a R$ 59,90
-   price:null    exibe o produto como valor sob consulta
-
-Use ponto para os centavos, sem o símbolo R$ e sem vírgula. Preserve as aspas,
-vírgulas e chaves da estrutura. Salve, recarregue o site e confira o resultado.
-O campo phone no início do mesmo arquivo define o WhatsApp da sacola. Os links de contato fixos nas páginas públicas e nos scripts de atendimento também devem ser atualizados se o número mudar.
-Use o número completo, somente dígitos: país + DDD + número.
 
 5. IMAGENS E APARÊNCIA
 
@@ -264,7 +261,7 @@ exatamente como recebida em assets/images/manu-banner.png (1536 x 1024).
 O site não aplica retoque no rosto, filtro ou distorção à fotografia.
 O texto foi ajustado para: para você, sua casa e para presentear
 
-CATÁLOGO ATUAL — AJUSTES 2, 25/10/2026
+REGISTRO HISTÓRICO DO CATÁLOGO — AJUSTES 2, 25/10/2026
 
 Os três grupos e seus filtros ficam em catalogGroups, em assets/js/app.js:
 
@@ -349,7 +346,7 @@ agenda e horários confirmados. O Empório é identificado com box 304.
 O PDF de referência, arquivos de análise, credenciais, publicador e editor
 privado não fazem parte do site publicado.
 
-AJUSTES 3 — ESTADO ATUAL EM 30/10/2026
+AJUSTES 3 — REGISTRO HISTÓRICO DE 30/10/2026
 
 Esta revisão substitui os pontos correspondentes das notas históricas acima.
 A fotografia do banner e as formas inferiores foram preservadas; a decoração
@@ -399,3 +396,14 @@ O editor não publica sozinho. Pelo dia em Curitiba, feiras encerradas deixam
 a lista atual, mas seus dados são preservados em agenda.js. Ajustes 3 retirou
 o histórico da interface pública, sem excluir esses registros.
 As instruções e as fontes estão em assets/agenda/COMO-ATUALIZAR.txt.
+
+
+ESTADO ATUAL — FICHAS E AJUSTES 4/5, 13/11/2026
+
+As orientações atuais de catálogo são as da seção 4. Os registros anteriores
+descrevem versões preservadas no histórico. Produtos sem ficha saíram da
+interface; os arquivos fotográficos antigos foram preservados. As ofertas
+antigas de Hortifruti e Tempo de Flores também saíram da aba pública.
+As três fotos das categorias foram substituídas pelas imagens fornecidas.
+Botões preenchidos têm texto branco. O rodapé mantém WhatsApp e Instagram,
+sem o link Fale conosco redundante. A FAQ permite uma pergunta aberta por vez.

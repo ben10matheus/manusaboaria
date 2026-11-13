@@ -71,7 +71,7 @@
       try {
         const result = engine.search(products, query);
         return result && Array.isArray(result.matches)
-          ? result.matches.filter(product => product && product.id !== undefined && product.id !== null)
+          ? result.matches.filter(product => product && product.available !== false && product.id !== undefined && product.id !== null)
           : [];
       } catch (_) {
         return null;
@@ -81,7 +81,7 @@
     function productLink(product, query) {
       const link = element('a', 'site-autocomplete-result');
       link.href = searchURL(query, product.id);
-      if (typeof product.image === 'string' && product.image) {
+      if (typeof product.image === 'string' && product.image.trim()) {
         const photo = element('img', 'site-autocomplete-thumb');
         photo.src = product.image;
         photo.alt = '';
@@ -91,7 +91,7 @@
         photo.decoding = 'async';
         link.append(photo);
       } else {
-        const placeholder = element('span', 'site-autocomplete-thumb site-autocomplete-placeholder', 'Manu');
+        const placeholder = element('span', 'site-autocomplete-thumb site-autocomplete-placeholder site-autocomplete-photo-placeholder', 'Foto em breve');
         placeholder.setAttribute('aria-hidden', 'true');
         link.append(placeholder);
       }

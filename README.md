@@ -4,6 +4,14 @@ Site da marca Manu Saboaria com catálogo, sacola, pedidos pelo WhatsApp, coleç
 
 Este pacote contém o site inteiro, incluindo fotos, logo e fontes locais. Não depende do Google Fotos para exibir as imagens.
 
+## Fichas de produtos
+
+Desde 13/11/2026, a fonte do catálogo é a pasta privada **Fichas dos produtos**, fora de `site`. Há uma ficha DOCX por item. Ao usar o publicador local, ele relê a pasta inteira: novas fichas entram, fichas retiradas saem e **Disponível: N/Não** fica oculto. **S/Sim/Sob Consulta** significa disponível, conforme confirmação do responsável. Os valores vêm da linha Valor, sem inferências de preço.
+
+**Coleção especial: Sim** inclui o mesmo item na aba Coleções Especiais. As fotos vêm da célula Foto ou de arquivos correspondentes na subpasta Fotos. Os bytes originais são preservados em `assets/produtos-fichas/`. O sabonete de Mel está sem foto, conforme a ficha, e mostra um espaço neutro. Composição e detalhes aparecem na ficha aberta no site.
+
+O publicador atualiza os arquivos gerados e as cópias locais antes do commit. O site publicado lê somente o catálogo gerado: não acessa pastas locais do proprietário. Os DOCX, relatórios e importador não são publicados. Uma ficha inválida interrompe a leitura e preserva o último catálogo. As 30 fichas atuais substituem os 26 registros anteriores.
+
 ## Atualizar com Git
 
 O projeto local em **C:\manu\Manu Saboaria\site** está conectado a `https://github.com/ben10matheus/manusaboaria.git`, na branch `main`.
@@ -46,20 +54,18 @@ Abra `index.html` na pasta completa para visualizar. Mantenha todos os arquivos 
 
 | Conteúdo | Arquivo ou pasta |
 | --- | --- |
-| Catálogo e preços | `assets/js/products.js` |
+| Catálogo e preços gerados pelas fichas | `assets/js/products.js` |
 | Fotos de destaque | `assets/images/` |
 | Fotos preservadas da antiga galeria | `assets/galeria/` |
 | Índice preservado da antiga galeria | `assets/js/gallery-data.js` |
 | Fotos da edição de primavera | `assets/eventos-especiais/primavera-2026/` |
 | Legendas da edição de Primavera | `assets/eventos-especiais/config.js` |
-| Hortifruti do Manu | `eventos-especiais.html` e `assets/css/colecoes.css` |
+| Coleções das fichas | `eventos-especiais.html`, `assets/js/fichas-colecoes.js` e `assets/css/colecoes.css` |
 | Cores e acabamento | `assets/css/marca.css` e `assets/css/acolhimento.css` |
 
 A galeria foi retirada da interface e dos links públicos. O endereço antigo `galeria.html` redireciona ao catálogo; as 137 fotos continuam preservadas em `assets/galeria/`.
 
-Em **Coleções Especiais**, **Hortifruti do Manu** é a coleção de abertura. Reutiliza fotos reais de `assets/galeria`: hero 026 e cards 032, 037, 038 e 080. Os quatro cards — Morango, Maracujá, Limão e Frutinhas para presentear — mostram **Valor sob consulta** e abrem consultas específicas no WhatsApp. As fotos mostram composições; não foram criados preços, kits com quantidade fixa ou novos registros no catálogo.
-
-**Tempo de Flores — Edição de Primavera** permanece abaixo, numa seção recolhível. A capa é estática e a galeria/lightbox mostra somente `especial1.jpg`, `especial3.jpg`, `especial6.jpg` e `especial8.jpg`, com os títulos Sabonete Artesanal, Vela Artesanal, Difusor de Ambiente e Água Perfumada. Os nove arquivos originais continuam em `assets/eventos-especiais/primavera-2026/`, e as cinco fotos anteriores também permanecem preservadas. `config.js` e `eventos.js` configuram apenas as quatro imagens navegáveis, sem alterar o Hortifruti ou a capa. O contato de Primavera fica centralizado após a nota da galeria; os antigos CTAs do banner e blocos introdutórios foram retirados.
+A aba **Coleções Especiais** lê o mesmo catálogo e mostra apenas produtos disponíveis com `specialCollection: true`, correspondente a **Coleção especial: Sim** na ficha. As 30 fichas atuais estão marcadas como Não, portanto a aba apresenta o estado de novas coleções em breve. Os materiais antigos de Hortifruti e Tempo de Flores continuam preservados nos arquivos e no backup; suas ofertas saíram da interface por confirmação do responsável.
 
 **Fale conosco** abre o WhatsApp diretamente. O endereço legado `fale-conosco.html` redireciona ao WhatsApp, sem uma página de atendimento. As oito dúvidas frequentes permanecem na home, e o Instagram aparece no rodapé logo abaixo do WhatsApp.
 
@@ -83,7 +89,7 @@ Os grupos e filtros ficam em `catalogGroups`, dentro de `assets/js/app.js`:
 
 - **Para Você:** Sabonetes, Body Splash, Geleia de Banho, Sais de Banho, Espuma de Banho, Escalda Pés, Creme Hidratante e Loção Pós Barba. Título: “Momento de cuidado e bem-estar.”
 - **Para Casa:** Velas, Água Perfumada, Difusores de Ambiente e Incenso. Título: “Aromas que acolhem e transformam ambientes.”
-- **Para Presentear:** Até R$ 39,90; De R$ 39,91 a R$ 69,90; De R$ 69,91 a R$ 99,90; Acima de R$ 99,90. Título: “Surpreenda com um toque especial.” As faixas não se sobrepõem e excluem produtos sob consulta. Hoje contêm, respectivamente, **11, 8, 4 e 0** produtos.
+- **Para Presentear:** Até R$ 39,90; De R$ 39,91 a R$ 69,90; De R$ 69,91 a R$ 99,90; Acima de R$ 99,90. Título: “Surpreenda com um toque especial.” As faixas não se sobrepõem e excluem produtos sob consulta. Os totais são calculados pelos preços das fichas disponíveis; atualmente são **30, 0, 0 e 0** produtos.
 
 Para Presentear abre `index.html?categoria=presentes#colecao`. O antigo item Presentes do menu e o bloco promocional “Um presente. Um jeito de cuidar.” permanecem retirados. Body Splash e Loção Pós Barba ainda não têm registros no catálogo; não inventar produtos ou preços para preencher filtros. A ordenação oferece Em destaque, Menor preço, Maior preço e Nome do produto (A-Z).
 
@@ -97,7 +103,7 @@ O carrossel tem **13 fotos originais**, com o casal em `assets/images/nossa-hist
 
 A busca oferece até três prévias enquanto você digita, com foto e preço. Quando houver mais correspondentes, **Mostrar mais** abre todos os resultados. O botão de pesquisa e Enter levam a `pesquisa.html?q=TERMO`, com todos os correspondentes e **Parecidos com sua pesquisa** abaixo. Os dois grupos usam os mesmos detalhes de produto e sacola do catálogo.
 
-As sugestões estão disponíveis no cabeçalho, no menu móvel, na busca do catálogo e na própria página de resultados. A lógica compartilhada fica em `assets/js/search-engine.js`, com acentos, plurais, prefixos e sugestões próximas. Os produtos continuam sendo mantidos em `assets/js/products.js`.
+As sugestões estão disponíveis no cabeçalho, no menu móvel, na busca do catálogo e na própria página de resultados. A lógica compartilhada fica em `assets/js/search-engine.js`, com acentos, plurais, prefixos e sugestões próximas. O arquivo `assets/js/products.js` é gerado pelas fichas DOCX privadas a cada atualização; não deve ser editado manualmente.
 
 ## Ajustes de 25 de outubro
 
@@ -105,7 +111,7 @@ A abertura mantém a fotografia real e usa o complemento “para você, sua casa
 
 O antigo bloco “Seu tempo. Seu ritual.” foi substituído por **Últimas Notícias**, em `index.html#noticias`, com quatro reportagens fornecidas no PDF: Prefeitura de Curitiba, RPC, Assembleia Legislativa do Paraná e RIC TV. As imagens extraídas ficam em `assets/images/noticias/`; os links e textos ficam no HTML. Não adicionar matérias ilustrativas do mockup como fontes reais.
 
-Na revisão de 25 de outubro, a home e a antiga página de contato receberam as mesmas oito dúvidas frequentes. Ajustes 3 substituiu a página de contato por um redirecionamento; as oito perguntas, incluindo escolha do sabonete e composição dos ingredientes, continuam na home. O rodapé usa **Navegue**. O acabamento comum está em `assets/css/ajustes2.css`; notícias e Hortifruti compartilham os controles manuais de `assets/js/cards-carousel.js`.
+Na revisão de 25 de outubro, a home e a antiga página de contato receberam as mesmas oito dúvidas frequentes. Ajustes 3 substituiu a página de contato por um redirecionamento; as oito perguntas, incluindo escolha do sabonete e composição dos ingredientes, continuam na home. O rodapé usa **Navegue**. O acabamento comum está em `assets/css/ajustes2.css`; as notícias usam os controles manuais de `assets/js/cards-carousel.js`.
 
 ## Ajustes 3 de 30 de outubro
 

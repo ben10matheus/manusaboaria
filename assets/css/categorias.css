@@ -1,10 +1,6 @@
-/* Categorias da arte aprovada: PNG original 1712 × 560, sem alterações.
-   As fotos vêm da mesma imagem, por CSS sprite. O painel orgânico opaco
-   cobre os textos e as setas antigos; os novos rótulos são HTML editável.
-   Retângulos (x, y, largura, altura), em pixels da arte original:
-   Para você: (32, 225, 534, 248)
-   Para a casa: (586, 225, 541, 248)
-   Para presentear: (1148, 225, 540, 248). */
+/* Categorias: formas, rótulos e setas aprovados preservados.
+   As três fotos reais vêm do ZIP fornecido em novembro, sem alteração de bytes.
+   A arte anterior categorias-ajustes.png permanece guardada nos assets. */
 
 .category-choices {
   padding: 46px 0 78px;
@@ -79,10 +75,7 @@
   width: 100%;
   aspect-ratio: var(--category-art-ratio);
   border-radius: inherit;
-  background-image: url('../images/categorias-ajustes.png');
-  background-repeat: no-repeat;
-  background-size: var(--category-art-size) 225.80645161%;
-  background-position: var(--category-art-x) 72.11538462%;
+  background: var(--category-panel);
 }
 
 .category-choice--voce {
@@ -116,6 +109,17 @@
   --category-wash-bottom: #f4c6c2;
   --category-line: #ca7b84;
   --category-arrow: #cb7882;
+}
+
+
+.category-choice__photo {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 44.5%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 75%;
+  pointer-events: none;
 }
 
 .category-choice__overlay {

@@ -1,292 +1,546 @@
-/* Catálogo Manu Saboaria. Valores do álbum consultados em 15/10/2026. price:null = consultar. */
+/* Gerado pelas fichas DOCX privadas. Edite as fichas e publique novamente. */
 window.MANU = {
   "phone": "5541999863000",
   "products": [
     {
-      "id": "sabonete-aveia",
-      "name": "Sabonete de Aveia",
+      "id": "acafrao",
+      "name": "Sabonete de Açafrão",
       "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 15,
-      "image": "assets/images/sabonete-aveia.webp",
-      "description": "Um cuidado simples para acompanhar o banho e deixar a rotina mais especial. A foto apresenta duas barras, mas o valor é por unidade.",
-      "detail": "Sabonete artesanal em barra de aveia. Um cuidado simples para acompanhar o seu banho e deixar a rotina mais especial. Valor por unidade; a foto apresenta duas barras.",
-      "size": "1 unidade"
-    },
-    {
-      "id": "difusor-200",
-      "name": "Difusor de Ambiente",
-      "category": "casa",
-      "categoryLabel": "Aromas para casa",
-      "price": 89,
-      "image": "assets/images/difusor-mangaja.webp",
-      "description": "Fragrância para perfumar os ambientes. Conteúdo: 200 ml.",
-      "detail": "Perfume o seu cantinho com o difusor do Manu. Acompanha varetas. A foto apresenta a versão Mangajá; converse com o Manu sobre outras fragrâncias disponíveis.",
-      "size": "200 ml · com varetas"
-    },
-    {
-      "id": "vela-vidro",
-      "name": "Vela em Vidro",
-      "category": "casa",
-      "categoryLabel": "Velas aromáticas",
-      "price": 69,
-      "image": "assets/images/vela-vidro.webp",
-      "description": "Uma opção para criar uma atmosfera acolhedora em casa.",
-      "detail": "Vela aromática grande em vidro. Uma companhia para um momento tranquilo em casa. Foto da fragrância Laranja e Cravo. Valor por unidade; consulte os aromas disponíveis.",
-      "size": "1 unidade · vidro grande"
-    },
-    {
-      "id": "agua-100",
-      "name": "Água Perfumada · 100 ml",
-      "category": "casa",
-      "categoryLabel": "Aromas para casa",
-      "price": 25,
-      "image": "assets/images/agua-perfumada-100.webp",
-      "description": "Perfume delicado para renovar o aroma dos ambientes.",
-      "detail": "Água perfumada em frasco de 100 ml. A foto mostra algumas fragrâncias da coleção. Escolha o seu aroma no atendimento e siga as orientações do rótulo para aplicação.",
-      "size": "100 ml · 1 unidade"
-    },
-    {
-      "id": "barbatimao",
-      "name": "Sabonete Barbatimão",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 25,
-      "image": "assets/images/sabonete-barbatimao.webp",
-      "description": "Sabonete artesanal de barbatimão.",
-      "detail": "Sabonete artesanal de barbatimão em formato redondo. Uma opção da linha de banho do Manu. Valor por unidade; imagem ilustrativa da coleção.",
-      "size": "1 unidade"
-    },
-    {
-      "id": "capivela",
-      "name": "Capivela",
-      "category": "casa",
-      "categoryLabel": "Velas & detalhes",
-      "price": 59.9,
-      "image": "assets/images/capivela.webp",
-      "description": "Vela com suporte em formato de capivara.",
-      "detail": "Um encontro entre aroma e decoração: a Capivela traz a figura da capivara para os seus momentos de aconchego. Consulte a fragrância e a disponibilidade da peça da foto.",
-      "size": "1 unidade"
-    },
-    {
-      "id": "geleia",
-      "name": "Geleia de Banho",
-      "category": "banho",
-      "categoryLabel": "Banho & cuidado",
-      "price": 45,
-      "image": "assets/images/geleia-banho.webp",
-      "description": "Geleia corporal para banho. · 200 ml",
-      "detail": "Geleia corporal para banho da marca Manu Saboaria. Na foto, Cereja e Avelã e Capim Limão. Valor por frasco. Informe a sua preferência de aroma nas observações da sacola.",
-      "size": "200 ml · 1 unidade"
-    },
-    {
-      "id": "arabescos",
-      "name": "Conjunto Arabescos",
-      "category": "presentes",
-      "categoryLabel": "Presentes e composições",
-      "price": 98,
-      "image": "assets/images/kit-arabescos.webp",
-      "description": "Conjunto de quatro sabonetes em relevo.",
-      "detail": "Conjunto com quatro sabonetes artesanais com desenhos em relevo. Cores e detalhes que tornam o banho e o presente ainda mais especiais. Confirme as combinações disponíveis com o Manu.",
-      "size": "Conjunto de 4 sabonetes"
-    },
-    {
-      "id": "bucha",
-      "name": "Sabonete com Bucha",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 20,
-      "image": "assets/images/sabonete-bucha.webp",
-      "description": "Sabonete com bucha vegetal.",
-      "detail": "Sabonete artesanal com bucha vegetal. A foto apresenta as versões Figo, Maracujá e Cerejeira. Valor por unidade; confirme a sua escolha no atendimento.",
-      "size": "1 unidade"
-    },
-    {
-      "id": "escalda-grande",
-      "name": "Escalda-pés · Grande",
-      "category": "banho",
-      "categoryLabel": "Pequenos rituais",
-      "price": 30,
-      "image": "assets/images/escalda-pes-grande.webp",
-      "description": "Escalda-pés em pote grande.",
-      "detail": "Uma proposta de pausa para a sua rotina. O escalda-pés do Manu aparece na foto nas versões Entre Pétalas e Rosas. Valor por pote grande. Siga as instruções do rótulo para preparar o seu ritual.",
-      "size": "1 pote · tamanho grande"
-    },
-    {
-      "id": "kit-cinco",
-      "name": "Caixa com 5 Sabonetes",
-      "category": "presentes",
-      "categoryLabel": "Presentes e composições",
-      "price": 75,
-      "image": "assets/images/kit-cinco-sabonetes.webp",
-      "description": "Caixa com cinco sabonetes artesanais.",
-      "detail": "Cinco sabonetes artesanais reunidos em uma caixa para presentear ou experimentar diferentes opções. A imagem mostra uma composição da coleção. Consulte as combinações disponíveis.",
-      "size": "Caixa com 5 sabonetes"
-    },
-    {
-      "id": "espuma",
-      "name": "Espuma de Banho",
-      "category": "banho",
-      "categoryLabel": "Banho & cuidado",
-      "price": 47,
-      "image": "assets/images/espuma-banho.webp",
-      "description": "Espuma de banho. · 200 ml",
-      "detail": "Espuma de banho da marca Manu Saboaria, fotografada na fragrância Pitanga. Valor por frasco. Converse com o Manu sobre os aromas disponíveis e siga as orientações de uso do rótulo.",
-      "size": "200 ml · 1 unidade"
-    },
-    {
-      "id": "agua-250",
-      "name": "Água Perfumada · 250 ml",
-      "category": "casa",
-      "categoryLabel": "Aromas para casa",
-      "price": 47,
-      "image": "assets/images/agua-perfumada-250.webp",
-      "description": "Água perfumada em frasco de 250 ml.",
-      "detail": "Água perfumada em frasco de 250 ml. A foto mostra algumas opções da linha. Informe a sua preferência nas observações; o Manu confirma as fragrâncias disponíveis. Siga as orientações do rótulo.",
-      "size": "250 ml · 1 unidade"
-    },
-    {
-      "id": "vela-latinha",
-      "name": "Vela na Latinha",
-      "category": "casa",
-      "categoryLabel": "Velas aromáticas",
-      "price": 40,
-      "image": "assets/images/vela-latinha.webp",
-      "description": "Vela aromática em latinha estampada.",
-      "detail": "Vela aromática em latinha estampada. Os recipientes da foto trazem cores e desenhos para acompanhar a sua decoração. Valor por unidade; estampas e fragrâncias conforme disponibilidade.",
-      "size": "1 unidade · latinha"
-    },
-    {
-      "id": "refil-difusor",
-      "name": "Refil de Difusor",
-      "category": "casa",
-      "categoryLabel": "Aromas para casa",
-      "price": 75,
-      "image": "assets/images/refil-difusor.webp",
-      "description": "Refil para difusor de ambiente. · 250 ml",
-      "detail": "Refil para difusor de ambiente. A foto apresenta a versão Cereja e Avelã. Consulte as demais fragrâncias para renovar o seu difusor favorito. Valor por frasco.",
-      "size": "250 ml"
-    },
-    {
-      "id": "sais",
-      "name": "Sais de Banho",
-      "category": "banho",
-      "categoryLabel": "Pequenos rituais",
-      "price": 45,
-      "image": "assets/images/sais-banho.webp",
-      "description": "Sais para banho e banheira.",
-      "detail": "Sais de banho e banheira da marca Manu Saboaria. A foto apresenta a versão Pitanga Preta. Consulte os aromas e siga as instruções da embalagem para uso.",
-      "size": "1 pote"
-    },
-    {
-      "id": "vela-decorada",
-      "name": "Vela em Vidro Decorado",
-      "category": "casa",
-      "categoryLabel": "Velas aromáticas",
-      "price": 59,
-      "image": "assets/images/vela-vidro-decorado.webp",
-      "description": "Vela em recipiente de vidro decorado.",
-      "detail": "Vela aromática em recipiente de vidro decorado. Uma opção para perfumar, decorar ou presentear. Valor por unidade. A cor do vidro, a tampa e a fragrância são confirmadas no atendimento.",
-      "size": "1 unidade · vidro decorado"
-    },
-    {
-      "id": "escalda-pequeno",
-      "name": "Escalda-pés · Pequeno",
-      "category": "banho",
-      "categoryLabel": "Pequenos rituais",
-      "price": 10,
-      "image": "assets/images/escalda-pes-pequeno.webp",
-      "description": "Escalda-pés em embalagem pequena.",
-      "detail": "Versão pequena do escalda-pés para experimentar ou incluir em um presente. A foto mostra a linha Calmaflor nos dois tamanhos; o valor anunciado corresponde à embalagem pequena.",
-      "size": "1 embalagem pequena"
-    },
-    {
-      "id": "incenso",
-      "name": "Incenso Aromático",
-      "category": "casa",
-      "categoryLabel": "Aromas para casa",
-      "price": 30,
-      "image": "assets/images/incenso-lavanda.webp",
-      "description": "Incenso aromático em frasco.",
-      "detail": "Incenso da marca Manu Saboaria em frasco. Na foto, a versão Lavanda. Consulte outras opções de aroma e utilize em local ventilado, em suporte adequado, seguindo o rótulo.",
-      "size": "1 frasco"
-    },
-    {
-      "id": "fosforos",
-      "name": "Fósforos Decorativos",
-      "category": "casa",
-      "categoryLabel": "Pequenos detalhes",
-      "price": 10,
-      "image": "assets/images/fosforos.webp",
-      "description": "Fósforos em frasco de vidro com rolha.",
-      "detail": "Fósforos em frasco de vidro com rolha. Um complemento para combinar com as velas do Manu e compor um presente. Mantenha longe de crianças e de fontes de calor.",
-      "size": "1 frasco"
-    },
-    {
-      "id": "lavanda",
-      "name": "Sabonete de Lavanda",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 15,
-      "image": "assets/images/sabonete-lavanda.webp",
-      "description": "Sabonete artesanal de lavanda.",
-      "detail": "Sabonete artesanal em barra na fragrância Lavanda. A foto apresenta Lavanda e Baunilha e Coco; o valor corresponde a uma barra de Lavanda. Confirme o aroma no atendimento.",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/4a0e29341f1b2f9328891b1d.jpg",
+      "description": "Combina cúrcuma, rica em curcuminoides, compostos conhecidos por suas propriedades antioxidantes, com uma fragrância marcante.",
+      "detail": "Combina cúrcuma, rica em curcuminoides, compostos conhecidos por suas propriedades antioxidantes, com uma fragrância marcante.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Chá Branco, Açafrão.",
       "size": "1 unidade"
     },
     {
       "id": "acai",
       "name": "Sabonete de Açaí",
       "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 15,
-      "image": "assets/images/sabonete-acai.webp",
-      "description": "Sabonete artesanal de açaí.",
-      "detail": "Sabonete artesanal em barra de Açaí. Um cuidado para acompanhar o seu momento de banho. Valor por unidade; detalhes e tonalidades podem variar entre as peças.",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/46e9c4b5fb6aab0bc135534a.jpg",
+      "description": "Frutado e adocicado, combina frescor e doçura em um aroma tropical e marcante. Uma experiência de banho perfumada e envolvente.",
+      "detail": "Frutado e adocicado, combina frescor e doçura em um aroma tropical e marcante. Uma experiência de banho perfumada e envolvente.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Açaí, Pó de beterraba.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "aguadearroz",
+      "name": "Sabonete de Água de Arroz",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/3d325116768a1f8d6683ed57.jpg",
+      "description": "Inspirado nos cuidados tradicionais com o arroz, ingrediente valorizado por sua associação à luminosidade e à aparência uniforme do rosto.",
+      "detail": "Inspirado nos cuidados tradicionais com o arroz, ingrediente valorizado por sua associação à luminosidade e à aparência uniforme do rosto.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Aveia, Extrato de Aveia, Arroz moído, Óleo de coco, Pó de castanha-da-índia, Lauril em pó.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "argilarosa",
+      "name": "Sabonete de Argila Rosa",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/004387212ac8f1faa05089d7.jpg",
+      "description": "Conhecida por sua aplicação em cuidados delicados com a pele, a argila rosa está associada à sensação de limpeza e frescor.",
+      "detail": "Conhecida por sua aplicação em cuidados delicados com a pele, a argila rosa está associada à sensação de limpeza e frescor.",
+      "composition": "Base Glicerinada, Lauril líquido, Argila rosa, Essência de Flor de Cerejeira.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "argilaroxa",
+      "name": "Sabonete de Argila Roxa",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/b494d7987c6ce537110d366d.jpg",
+      "description": "A argila roxa é um ingrediente mineral associado à revitalização e ao cuidado com a pele, trazendo um toque especial ao sabonete.",
+      "detail": "A argila roxa é um ingrediente mineral associado à revitalização e ao cuidado com a pele, trazendo um toque especial ao sabonete.",
+      "composition": "Base Glicerinada, Lauril líquido, Argila roxa, Essência de Açaí.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "argilaverde",
+      "name": "Sabonete de Argila Verde",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/a6d40d1f0963d6e38bd918c1.jpg",
+      "description": "Especialmente utilizada em produtos para pele oleosa, a argila verde possui propriedades absorventes e é conhecida por sua associação ao controle da oleosidade.",
+      "detail": "Especialmente utilizada em produtos para pele oleosa, a argila verde possui propriedades absorventes e é conhecida por sua associação ao controle da oleosidade.",
+      "composition": "Base Glicerinada, Lauril líquido, Argila verde, Essência Marine.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "aveiaeamendoas",
+      "name": "Sabonete de Aveia e Amêndoas",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/690dcd3dbe2ef5d1c0bf6dc4.png",
+      "description": "A aveia é conhecida por suas propriedades suavizantes, enquanto as amêndoas são valorizadas pela riqueza em lipídios e associação à nutrição da pele.",
+      "detail": "A aveia é conhecida por suas propriedades suavizantes, enquanto as amêndoas são valorizadas pela riqueza em lipídios e associação à nutrição da pele.",
+      "composition": "Base Glicerinada, Lauril líquido, Aveia moída, Essência de Aveia, Extrato de Aveia, Essência de Amêndoas, Extrato de Amêndoas.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "babosa",
+      "name": "Sabonete de Babosa",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/2cad00bf86e2cc5289c49f8c.jpg",
+      "description": "Conhecida por suas propriedades hidratantes e pela sensação de frescor e conforto que proporciona, a babosa é um ingrediente tradicional nos cuidados com a pele.",
+      "detail": "Conhecida por suas propriedades hidratantes e pela sensação de frescor e conforto que proporciona, a babosa é um ingrediente tradicional nos cuidados com a pele.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Capim Limão.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "banhodafortuna",
+      "name": "Sabonete de Banho da Fortuna",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/7b79b49d099f41029465933e.jpg",
+      "description": "Inspirado nas tradições de prosperidade e boas energias, transforma o banho em um ritual simbólico de renovação e atração de boas oportunidades, unindo autocuidado, intenção e significado.",
+      "detail": "Inspirado nas tradições de prosperidade e boas energias, transforma o banho em um ritual simbólico de renovação e atração de boas oportunidades, unindo autocuidado, intenção e significado.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Laranja, Essência de Canela, Mica dourada.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "barbatimao",
+      "name": "Sabonete de Barbatimão",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/d25ad28a95bb6b1beab7080a.png",
+      "description": "Rico em taninos e tradicionalmente conhecido por suas propriedades adstringentes, o barbatimão é um ingrediente da flora brasileira bastante valorizado nos cuidados com a pele.",
+      "detail": "Rico em taninos e tradicionalmente conhecido por suas propriedades adstringentes, o barbatimão é um ingrediente da flora brasileira bastante valorizado nos cuidados com a pele.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Barbatimão, Essência de Aveia, Extrato de Aveia, Óleo de Melaleuca, Mentol.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "baunilhaecoco",
+      "name": "Sabonete de Baunilha e Coco",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/9582f3150152b47c1d592912.jpg",
+      "description": "A doçura envolvente da baunilha encontra o toque tropical e cremoso do coco, criando uma combinação de aromas aconchegantes e suaves.",
+      "detail": "A doçura envolvente da baunilha encontra o toque tropical e cremoso do coco, criando uma combinação de aromas aconchegantes e suaves.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Baunilha, Óleo de coco extravirgem, Essência de Coco, Mica dourada.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "bergamota",
+      "name": "Sabonete de Bergamota",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/ba572e7cf66ecce5c6047711.jpg",
+      "description": "Com notas cítricas e um toque elegante e levemente floral, apresenta um aroma fresco e sofisticado.",
+      "detail": "Com notas cítricas e um toque elegante e levemente floral, apresenta um aroma fresco e sofisticado.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Camomila, Essência de Bergamota.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "blueberry",
+      "name": "Sabonete de Blueberry",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/6de03eb1f4acef85da6c9d83.jpg",
+      "description": "Com perfil frutado, adocicado e envolvente, remete às frutas vermelhas e silvestres. Um aroma moderno e marcante.",
+      "detail": "Com perfil frutado, adocicado e envolvente, remete às frutas vermelhas e silvestres. Um aroma moderno e marcante.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Frutas Vermelhas, Extrato de blueberry em pó.",
       "size": "1 unidade"
     },
     {
       "id": "calendula",
       "name": "Sabonete de Calêndula",
       "category": "sabonetes",
-      "categoryLabel": "Sabonetes artesanais",
-      "price": 15,
-      "image": "assets/images/sabonete-calendula.webp",
-      "description": "Sabonete artesanal de calêndula.",
-      "detail": "Sabonete artesanal em barra de Calêndula. O valor é por unidade. Confirme a disponibilidade com o Manu.",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/be60c6f19b52617bdb0ca3ba.jpg",
+      "description": "Tradicionalmente associada ao cuidado de peles delicadas e sensíveis, a calêndula é conhecida por suas propriedades calmantes.",
+      "detail": "Tradicionalmente associada ao cuidado de peles delicadas e sensíveis, a calêndula é conhecida por suas propriedades calmantes.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Calêndula, Extrato de Calêndula, Flores de calêndula.",
       "size": "1 unidade"
     },
     {
-      "id": "liquido",
-      "name": "Sabonete Líquido",
-      "category": "banho",
-      "categoryLabel": "Banho & cuidado",
-      "price": null,
-      "image": "assets/images/sabonete-liquido.webp",
-      "description": "Sabonete líquido. · 250 ml",
-      "detail": "Sabonete líquido da marca Manu Saboaria. A foto apresenta a versão Aveia e Amêndoas. Consulte com o Manu o valor atualizado e as fragrâncias disponíveis.",
-      "size": "250 ml"
+      "id": "camomila",
+      "name": "Sabonete de Camomila",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/75bd36a8832990b2058cf042.png",
+      "description": "Tradicionalmente utilizada em produtos para o cuidado com a pele, a camomila é associada à suavidade e à delicadeza.",
+      "detail": "Tradicionalmente utilizada em produtos para o cuidado com a pele, a camomila é associada à suavidade e à delicadeza.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Camomila, Essência de Camomila, Flores de camomila.",
+      "size": "1 unidade"
     },
     {
-      "id": "creme-maos",
-      "name": "Creme de Mãos",
-      "category": "banho",
-      "categoryLabel": "Banho & cuidado",
-      "price": null,
-      "image": "assets/images/creme-maos.webp",
-      "description": "Creme de mãos. · 60 ml",
-      "detail": "Creme de mãos do Manu, fotografado na versão Jardim Secreto. Consulte o valor atualizado, os aromas e a disponibilidade no atendimento.",
-      "size": "60 ml"
+      "id": "capimlimao",
+      "name": "Sabonete de Capim Limão",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/7fafed9b0f5dda893ae7e49d.png",
+      "description": "As notas cítricas e herbais se unem em um aroma fresco, leve e revigorante, que desperta os sentidos e traz energia ao banho.",
+      "detail": "As notas cítricas e herbais se unem em um aroma fresco, leve e revigorante, que desperta os sentidos e traz energia ao banho.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Capim Limão, Pigmento verde.",
+      "size": "1 unidade"
     },
     {
-      "id": "presente-personalizado",
-      "name": "Presente do Seu Jeito",
-      "category": "presentes",
-      "categoryLabel": "Presentes e composições",
-      "price": null,
-      "image": "assets/images/presente-carinho.webp",
-      "description": "Composição de produtos sob consulta.",
-      "detail": "Combine os produtos favoritos de quem você ama. A imagem é uma referência de composição. Conte para o Manu a sua ideia, a ocasião e o orçamento para receber as opções de presente.",
-      "size": "Composição sob consulta"
+      "id": "carvaoativado",
+      "name": "Sabonete de Carvão Ativado",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/26ab7406005cefe3c07c9707.jpg",
+      "description": "Conhecido por sua capacidade de adsorver impurezas, o carvão ativado é utilizado em produtos voltados à limpeza da pele.",
+      "detail": "Conhecido por sua capacidade de adsorver impurezas, o carvão ativado é utilizado em produtos voltados à limpeza da pele.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Bergamota, Extrato de Calêndula, Carvão ativado, Óleo de Calêndula, Essência de Capim Limão.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "cerejaeavela",
+      "name": "Sabonete de Cereja e Avelã",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/1f0cb381179240cf8f292980.png",
+      "description": "O aroma frutado e adocicado da cereja encontra as notas cremosas e aconchegantes da avelã, criando uma combinação envolvente e sofisticada.",
+      "detail": "O aroma frutado e adocicado da cereja encontra as notas cremosas e aconchegantes da avelã, criando uma combinação envolvente e sofisticada.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Cereja e Avelã, Óleo de coco extravirgem e Mica cobre.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "lavanda",
+      "name": "Sabonete de Lavanda",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/5535d4996b926232e7f7ed50.jpg",
+      "description": "Com notas florais e herbais, apresenta um aroma clássico, suave e facilmente reconhecível, que deixa o banho delicadamente perfumado.",
+      "detail": "Com notas florais e herbais, apresenta um aroma clássico, suave e facilmente reconhecível, que deixa o banho delicadamente perfumado.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Lavanda, Essência de Lavanda, Pigmento roxo.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "macadamia",
+      "name": "Sabonete de Macadâmia",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/100e8e949f858792df750ea8.png",
+      "description": "Valorizada por sua associação à maciez da pele, a macadâmia é conhecida por sua presença em produtos de cuidado com toque cremoso e aveludado.",
+      "detail": "Valorizada por sua associação à maciez da pele, a macadâmia é conhecida por sua presença em produtos de cuidado com toque cremoso e aveludado.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Macadâmia, Óleo de coco, Mica dourada.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "mangaja",
+      "name": "Sabonete de Mangajá",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/07716be5dd2064918a68a0e4.png",
+      "description": "A doçura da manga se combina ao toque cítrico e vibrante do maracujá, criando uma combinação tropical de aromas frutados.",
+      "detail": "A doçura da manga se combina ao toque cítrico e vibrante do maracujá, criando uma combinação tropical de aromas frutados.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Lavanda, Essência de Manga, Essência de Maracujá, Pigmento amarelo e laranja, Sementes de maracujá.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "maracuja",
+      "name": "Sabonete de Maracujá",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/9225fc9b94e11432e03fa44c.jpg",
+      "description": "Com notas frutadas e um toque cítrico, combina frescor e intensidade em um aroma tropical e cheio de personalidade.",
+      "detail": "Com notas frutadas e um toque cítrico, combina frescor e intensidade em um aroma tropical e cheio de personalidade.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Lavanda, Essência de Maracujá, Pigmento amarelo, Sementes de maracujá.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "marine",
+      "name": "Sabonete de Marine",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/2e31f7d55280d87f941cdfc4.jpg",
+      "description": "Inspirado na brisa do mar, apresenta notas aquáticas e um toque aromático que remete à natureza. Um perfil fresco, leve e com personalidade.",
+      "detail": "Inspirado na brisa do mar, apresenta notas aquáticas e um toque aromático que remete à natureza. Um perfil fresco, leve e com personalidade.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência Marine, Extrato de Calêndula, Extrato de Própolis, Extrato de Aloe Vera, Extrato de Camomila, Mica azul.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "mel",
+      "name": "Sabonete de Mel",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Com aroma adocicado e envolvente, remete à doçura natural do mel, em um perfil cremoso e delicadamente marcante.",
+      "detail": "Com aroma adocicado e envolvente, remete à doçura natural do mel, em um perfil cremoso e delicadamente marcante.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Mel, Extrato de Mel, Mel puro.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "morangoechampagne",
+      "name": "Sabonete de Morango e Champagne",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/8d9aeced7cff1f6e0c661fed.png",
+      "description": "A doçura frutada do morango encontra o toque sofisticado do champagne em uma combinação elegante.",
+      "detail": "A doçura frutada do morango encontra o toque sofisticado do champagne em uma combinação elegante.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Amêndoas, Essência de Morango e Champagne, Óleo de coco extravirgem, Mica dourada, Mica bronze.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "pitangapreta",
+      "name": "Sabonete de Pitanga Preta",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/2169341dc91adccafaf1fb7b.jpg",
+      "description": "Com nuances adocicadas e um toque levemente ácido, apresenta uma fragrância frutada e intensa, de personalidade tropical e marcante.",
+      "detail": "Com nuances adocicadas e um toque levemente ácido, apresenta uma fragrância frutada e intensa, de personalidade tropical e marcante.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aveia, Essência de Pitanga Preta, Pigmento vinho.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "pitaya",
+      "name": "Sabonete de Pitaya",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/d5d13c32e08124468d733a61.jpg",
+      "description": "Com perfil frutado, exótico e vibrante, traz um toque tropical e delicadamente adocicado.",
+      "detail": "Com perfil frutado, exótico e vibrante, traz um toque tropical e delicadamente adocicado.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de blueberry em pó, Essência de Pitaya, Sementes de coza.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "sabonetecombucha",
+      "name": "Sabonete com Bucha",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 20.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/3c5dbc2ec30df1c6c07486c8.jpg",
+      "description": "Une a limpeza do sabonete à ação esfoliante da bucha vegetal, auxiliando na remoção mecânica de células superficiais durante o banho. Consulte disponibilidade da fragrância.",
+      "detail": "Une a limpeza do sabonete à ação esfoliante da bucha vegetal, auxiliando na remoção mecânica de células superficiais durante o banho. Consulte disponibilidade da fragrância.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aveia, Essência e Pigmento.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "verbena",
+      "name": "Sabonete de Verbena",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/415a8c31b6a522ee72a5585c.jpg",
+      "description": "Com perfil cítrico e herbal, apresenta notas refrescantes e naturais, acompanhadas de um toque cítrico marcante.",
+      "detail": "Com perfil cítrico e herbal, apresenta notas refrescantes e naturais, acompanhadas de um toque cítrico marcante.",
+      "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Verbena, Pigmento verde.",
+      "size": "1 unidade"
+    },
+    {
+      "id": "xouruca",
+      "name": "Sabonete de Xô Uruca",
+      "category": "sabonetes",
+      "categoryLabel": "Sabonetes",
+      "groups": [
+        "voce"
+      ],
+      "type": "sabonetes",
+      "price": 15.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/d241d374122993b29304ab7a.jpg",
+      "description": "Inspirado na tradição popular, remete a um banho simbólico de limpeza e renovação de energias. Uma criação com significado, que une o cuidado pessoal a um ritual de boas vibrações.",
+      "detail": "Inspirado na tradição popular, remete a um banho simbólico de limpeza e renovação de energias. Uma criação com significado, que une o cuidado pessoal a um ritual de boas vibrações.",
+      "composition": "Base Glicerinada, Lauril líquido, Essência de Arruda, Extrato de Alecrim, Sal marinho, Essência de Alecrim, Alecrim desidratado, Pigmento verde.",
+      "size": "1 unidade"
     }
   ]
 };

@@ -7,11 +7,17 @@
   const singulars = {
     maos: 'mao', pes: 'pe', sais: 'sal', refis: 'refil', difusores: 'difusor',
     artesanais: 'artesanal', aromaticas: 'aromatico', aromatica: 'aromatico',
-    aromaticos: 'aromatico', composicoes: 'composicao', flores: 'flor', cores: 'cor'
+    aromaticos: 'aromatico', composicoes: 'composicao', flores: 'flor', cores: 'cor',
+    colecoes: 'colecao', especiais: 'especial'
   };
   const categoryAliases = {
     sabonetes: 'sabonete banho cuidado voce',
     banho: 'banho cuidado corporal voce',
+    casa: 'casa ambiente aroma aromatico decoracao',
+    presentes: 'presente presentear lembranca lembrancinha'
+  };
+  const groupAliases = {
+    voce: 'voce banho cuidado corporal',
     casa: 'casa ambiente aroma aromatico decoracao',
     presentes: 'presente presentear lembranca lembrancinha'
   };
@@ -51,11 +57,14 @@
   }
 
   function makeRecord(product, index) {
+    const groups = Array.isArray(product.groups) ? product.groups.filter(group => typeof group === 'string') : [];
     const fields = [
       [product.name, 120], [product.categoryLabel, 55], [product.category, 45],
+      [product.type, 45], [groups.map(group => groupAliases[group] || group).join(' '), 28],
       [product.description, 35], [product.size, 25],
       [categoryAliases[product.category] || '', 28], [productAliases[product.id] || '', 38],
-      [Array.isArray(product.scents) ? product.scents.join(' ') : '', 38]
+      [Array.isArray(product.scents) ? product.scents.join(' ') : '', 38],
+      [product.specialCollection === true ? 'colecao especial' : '', 25]
     ].map(([value, weight]) => ({ words: terms(value), weight }));
     return {
       product, index, key: product.id == null ? 'index:' + index : 'id:' + product.id,
@@ -109,19 +118,25 @@
 
   function relatedFamily(query) {
     const has = target => query.some(word => word === target || (word.length >= 3 && target.startsWith(word)));
-    if (has('capivela') || has('capivara')) return record => record.product.id === 'capivela';
-    if (has('vela')) return record => record.product.id === 'capivela' || terms(record.product.name).includes('vela');
-    if (has('sabonete')) return record => terms(record.product.name).includes('sabonete') || record.product.category === 'sabonetes';
-    if (has('difusor') || has('aromatizador')) return record => terms(record.product.name).includes('difusor');
-    if (has('escalda')) return record => terms(record.product.name).includes('escalda');
-    if (has('agua')) return record => terms(record.product.name).includes('agua');
+    const typeIs = (record, type) => record.product.type === type;
+    const inGroup = (record, group) => {
+      if (Array.isArray(record.product.groups) && record.product.groups.length) return record.product.groups.includes(group);
+      return group === 'voce' ? ['sabonetes', 'banho'].includes(record.product.category) : record.product.category === group;
+    };
+    if (has('capivela') || has('capivara')) return record => record.product.id === 'capivela'
+      || terms(record.product.name).some(word => word === 'capivela' || word === 'capivara');
+    if (has('vela')) return record => typeIs(record, 'velas') || record.product.id === 'capivela' || terms(record.product.name).includes('vela');
+    if (has('sabonete')) return record => typeIs(record, 'sabonetes') || terms(record.product.name).includes('sabonete') || record.product.category === 'sabonetes';
+    if (has('difusor') || has('aromatizador')) return record => typeIs(record, 'difusores-de-ambiente') || terms(record.product.name).includes('difusor');
+    if (has('escalda')) return record => typeIs(record, 'escalda-pes') || terms(record.product.name).includes('escalda');
+    if (has('agua')) return record => typeIs(record, 'agua-perfumada') || terms(record.product.name).includes('agua');
     if (has('presente') || has('presentear') || has('kit') || has('caixa') || has('conjunto')) {
-      return record => record.product.category === 'presentes';
+      return record => inGroup(record, 'presentes');
     }
     if (has('banho') || has('cuidado') || has('voce')) {
-      return record => record.product.category === 'banho' || record.product.category === 'sabonetes';
+      return record => inGroup(record, 'voce');
     }
-    if (has('casa') || has('aroma') || has('aromatico') || has('ambiente')) return record => record.product.category === 'casa';
+    if (has('casa') || has('aroma') || has('aromatico') || has('ambiente')) return record => inGroup(record, 'casa');
     return null;
   }
 
@@ -129,7 +144,7 @@
     const words = terms(query);
     if (!Array.isArray(products) || !words.length) return { matches: [], similar: [] };
     const seen = new Set();
-    const records = products.filter(product => product && typeof product === 'object').map(makeRecord).filter(record => {
+    const records = products.filter(product => product && typeof product === 'object' && product.available !== false).map(makeRecord).filter(record => {
       if (seen.has(record.key)) return false;
       seen.add(record.key);
       return true;

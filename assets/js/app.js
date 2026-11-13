@@ -4,7 +4,12 @@
 
   function init() {
     const source = window.MANU || {};
-    const products = Array.isArray(source.products) ? source.products.filter(product => product && typeof product.id === 'string') : [];
+    const seenProductIds = new Set();
+    const products = Array.isArray(source.products) ? source.products.filter(product => {
+      if (!product || typeof product.id !== 'string' || !product.id || product.available === false || seenProductIds.has(product.id)) return false;
+      seenProductIds.add(product.id);
+      return true;
+    }) : [];
     const productMap = new Map(products.map(product => [product.id, product]));
     const phone = String(source.phone || '5541999863000').replace(/\D/g, '');
     const currency = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -65,6 +70,16 @@
         ]
       }
     };
+    // Keep the approved filters first; additional supplied lines use their own labels.
+    products.forEach(product => {
+      const id = productType(product);
+      const label = typeof product.categoryLabel === 'string' ? product.categoryLabel.trim() : '';
+      if (!id || !label) return;
+      productGroups(product).forEach(group => {
+        const types = catalogGroups[group].types;
+        if (!types.some(type => type.id === id)) types.push({ id, label });
+      });
+    });
 
     function element(tag, className, text) {
       const node = document.createElement(tag);
@@ -92,6 +107,10 @@
       return typeof product.price === 'number' && Number.isFinite(product.price) && product.price >= 0;
     }
 
+    function canPurchase(product) {
+      return Boolean(product && product.available !== false && product.consultOnly !== true && isPriced(product));
+    }
+
     function priceLabel(product) {
       return isPriced(product) ? currency.format(product.price) : 'Sob consulta';
     }
@@ -110,7 +129,8 @@
     }
 
     function consultationMessage(product, quantity = 1) {
-      return 'Olá, Manu! Gostaria de saber mais sobre ' + product.name + (quantity > 1 ? ' (' + quantity + ' unidades)' : '') + '. Pode me passar o valor e as opções disponíveis?';
+      return 'Olá, Manu! Gostaria de saber mais sobre ' + product.name + (quantity > 1 ? ' (' + quantity + ' unidades)' : '')
+        + (isPriced(product) ? '. Pode confirmar a disponibilidade e as opções?' : '. Pode me passar o valor e as opções disponíveis?');
     }
 
     function notify(message) {
@@ -139,7 +159,7 @@
         const items = Array.isArray(saved) ? saved : saved && Array.isArray(saved.items) ? saved.items : [];
         const quantities = new Map();
         items.forEach(item => {
-          if (!item || !productMap.has(item.id) || !isPriced(productMap.get(item.id))) return;
+          if (!item || !productMap.has(item.id) || !canPurchase(productMap.get(item.id))) return;
           const quantity = Number(item.quantity);
           if (!Number.isFinite(quantity) || quantity < 1) return;
           quantities.set(item.id, boundedQuantity((quantities.get(item.id) || 0) + quantity));
@@ -188,6 +208,12 @@
     });
 
     function productImage(product, className, lazy = true) {
+      if (typeof product.image !== 'string' || !product.image.trim()) {
+        const placeholder = element('div', className + ' product-photo-placeholder', 'Foto em breve');
+        placeholder.setAttribute('role', 'img');
+        placeholder.setAttribute('aria-label', 'Foto em breve de ' + product.name);
+        return placeholder;
+      }
       const img = element('img', className);
       img.src = product.image;
       img.alt = product.name;
@@ -221,11 +247,11 @@
       footer.append(element('p', 'product-price', priceLabel(product)));
       const add = element('button', 'add-product');
       add.type = 'button';
-      add.dataset.action = isPriced(product) ? 'add' : 'view';
+      add.dataset.action = canPurchase(product) ? 'add' : 'view';
       add.dataset.productId = product.id;
-      add.setAttribute('aria-label', isPriced(product) ? 'Adicionar ' + product.name + ' à sacola' : 'Consultar ' + product.name);
-      add.title = isPriced(product) ? 'Adicionar à sacola' : 'Consultar produto';
-      add.append(icon(isPriced(product) ? 'plus' : 'whatsapp'));
+      add.setAttribute('aria-label', canPurchase(product) ? 'Adicionar ' + product.name + ' à sacola' : 'Consultar ' + product.name);
+      add.title = canPurchase(product) ? 'Adicionar à sacola' : 'Consultar produto';
+      add.append(icon(canPurchase(product) ? 'plus' : 'whatsapp'));
       footer.append(add);
       body.append(footer);
       article.append(imageWrap, body);
@@ -234,6 +260,17 @@
 
     function hasCatalogGroup(value) {
       return typeof value === 'string' && Object.prototype.hasOwnProperty.call(catalogGroups, value);
+    }
+
+    function productGroups(product) {
+      if (Array.isArray(product.groups) && product.groups.length) return product.groups.filter(hasCatalogGroup);
+      if (product.category === 'casa') return ['casa'];
+      if (product.category === 'sabonetes' || product.category === 'banho') return ['voce'];
+      return product.category === 'presentes' ? ['presentes'] : [];
+    }
+
+    function productType(product) {
+      return typeof product.type === 'string' ? product.type.trim() : '';
     }
 
     function catalogTarget(value) {
@@ -247,24 +284,25 @@
     }
 
     function matchesCatalogSelection(product) {
+      if (product.available === false) return false;
       // A pagina de pesquisa sempre mostra todos os matches do motor de busca.
       if (isSearchPage || state.filter === 'all' || state.filter === 'todos') return true;
       const settings = hasCatalogGroup(state.filter) ? catalogGroups[state.filter] : null;
       if (!settings) return false;
-      const inGroup = state.filter === 'presentes'
-        || (state.filter === 'casa' && product.category === 'casa')
-        || (state.filter === 'voce' && (product.category === 'sabonetes' || product.category === 'banho'));
+      const inGroup = state.filter === 'presentes' || productGroups(product).includes(state.filter);
       if (!inGroup) return false;
       if (state.type === 'all') return true;
       const type = settings.types.find(item => item.id === state.type);
       if (!type) return true;
-      if (state.filter === 'presentes') {
-        if (!isPriced(product)) return false;
+      if (state.filter === 'presentes' && (type.minCents !== undefined || type.maxCents !== undefined)) {
+        if (!canPurchase(product)) return false;
         const cents = Math.round(product.price * 100);
         return (type.minCents === undefined || cents >= type.minCents)
           && (type.maxCents === undefined || cents <= type.maxCents);
       }
-      return type.ids.includes(product.id) || (type.category && product.category === type.category);
+      const suppliedType = productType(product);
+      if (suppliedType) return suppliedType === type.id;
+      return (Array.isArray(type.ids) && type.ids.includes(product.id)) || Boolean(type.category && product.category === type.category);
     }
 
     function renderCatalogControls() {
@@ -385,7 +423,7 @@
     }
 
     function showProduct(product) {
-      if (!productContent) return;
+      if (!productContent || !product || product.available === false) return;
       selectedProduct = product;
       selectedQuantity = 1;
       const layout = element('div', 'dialog-product-layout');
@@ -398,6 +436,12 @@
       info.append(title);
       info.append(element('p', 'dialog-product-detail', product.detail || product.description));
       if (product.size) info.append(element('p', 'dialog-product-size', product.size));
+      if (typeof product.composition === 'string' && product.composition.trim()) {
+        const composition = element('section', 'dialog-product-composition');
+        composition.append(element('h3', 'dialog-product-composition-title', 'Composição'),
+          element('p', 'dialog-product-composition-text', product.composition));
+        info.append(composition);
+      }
       if (Array.isArray(product.scents) && product.scents.length) {
         info.append(element('p', 'dialog-product-scents-label', 'Aromas disponíveis'));
         const scents = element('ul', 'dialog-product-scents');
@@ -416,7 +460,7 @@
       value.setAttribute('aria-live', 'polite');
       quantity.append(decrease, value, quantityButton('increase', 'Aumentar quantidade'));
       purchase.append(quantity);
-      if (isPriced(product)) {
+      if (canPurchase(product)) {
         const add = element('button', 'button button-primary product-dialog-add', 'Adicionar à sacola');
         add.type = 'button';
         add.prepend(icon('bag'));
@@ -435,7 +479,7 @@
         purchase.append(consult);
       }
       info.append(purchase);
-      if (isPriced(product)) info.append(element('p', 'dialog-product-note', 'Seu pedido será combinado com o Manu pelo WhatsApp.'));
+      if (canPurchase(product)) info.append(element('p', 'dialog-product-note', 'Seu pedido será combinado com o Manu pelo WhatsApp.'));
       layout.append(imageWrap, info);
       productContent.replaceChildren(layout);
       if (productDialog) productDialog.setAttribute('aria-labelledby', title.id);
@@ -445,7 +489,7 @@
 
     function addProduct(id, quantity = 1) {
       const product = productMap.get(id);
-      if (!product || !isPriced(product)) return;
+      if (!canPurchase(product)) return;
       const current = state.cart.find(item => item.id === id);
       const previous = current ? current.quantity : 0;
       const next = boundedQuantity(previous + boundedQuantity(quantity));
@@ -687,6 +731,19 @@
     }
 
     document.querySelectorAll('[data-close-cart]').forEach(button => button.addEventListener('click', () => closeDialog(cartDialog)));
+    document.querySelectorAll('.faq-list').forEach(list => {
+      const items = Array.from(list.querySelectorAll('details'));
+      let initialOpen = false;
+      items.forEach(item => {
+        if (item.open) {
+          if (initialOpen) item.open = false;
+          initialOpen = true;
+        }
+        item.addEventListener('toggle', () => {
+          if (item.open) items.forEach(other => { if (other !== item) other.open = false; });
+        });
+      });
+    });
     window.addEventListener('storage', event => {
       if (event.key !== storageKey) return;
       restoreCart(event.newValue);
