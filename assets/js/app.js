@@ -207,13 +207,31 @@
       });
     });
 
-    function productImage(product, className, lazy = true) {
-      if (typeof product.image !== 'string' || !product.image.trim()) {
-        const placeholder = element('div', className + ' product-photo-placeholder', 'Foto em breve');
-        placeholder.setAttribute('role', 'img');
-        placeholder.setAttribute('aria-label', 'Foto em breve de ' + product.name);
-        return placeholder;
-      }
+    function photoPlaceholder(product, className, lazy = true, compact = false) {
+      const placeholder = element('div', className + ' product-photo-placeholder photo-coming-soon' + (compact ? ' photo-coming-soon--compact' : ''));
+      const description = 'Caricatura do Manu com aviso: Foto em breve. Qualidade garantida. A foto de ' + product.name + ' ainda não está disponível.';
+      const art = element('img', 'photo-coming-soon-art');
+      art.src = 'assets/images/manu-foto-em-breve.png';
+      art.alt = compact ? '' : description;
+      art.width = 1122;
+      art.height = 1402;
+      art.loading = lazy ? 'lazy' : 'eager';
+      art.decoding = 'async';
+      // The artwork never retries the same fallback if its own file cannot load.
+      art.addEventListener('error', () => {
+        art.remove();
+        if (!compact) {
+          placeholder.setAttribute('role', 'img');
+          placeholder.setAttribute('aria-label', description);
+        }
+      }, { once: true });
+      placeholder.append(art);
+      if (compact) placeholder.setAttribute('aria-hidden', 'true');
+      return placeholder;
+    }
+
+    function productImage(product, className, lazy = true, compact = false) {
+      if (typeof product.image !== 'string' || !product.image.trim()) return photoPlaceholder(product, className, lazy, compact);
       const img = element('img', className);
       img.src = product.image;
       img.alt = product.name;
@@ -221,6 +239,7 @@
       img.height = 720;
       img.decoding = 'async';
       img.loading = lazy ? 'lazy' : 'eager';
+      img.addEventListener('error', () => img.replaceWith(photoPlaceholder(product, className, lazy, compact)), { once: true });
       return img;
     }
 
@@ -559,7 +578,7 @@
         state.cart.forEach(item => {
           const product = productMap.get(item.id);
           const row = element('div', 'cart-item');
-          row.append(productImage(product, 'cart-item-image'));
+          row.append(productImage(product, 'cart-item-image', true, true));
           const info = element('div', 'cart-item-info');
           info.append(element('h3', 'cart-item-name', product.name), element('p', 'cart-item-unit', priceLabel(product) + ' / un.'));
           const controls = element('div', 'cart-item-controls');

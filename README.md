@@ -8,7 +8,7 @@ Este pacote contém o site inteiro, incluindo fotos, logo e fontes locais. Não 
 
 Desde 13/11/2026, a fonte do catálogo é a pasta privada **Fichas dos produtos**, fora de `site`. Há uma ficha DOCX por item. Ao usar o publicador local, ele relê a pasta inteira: novas fichas entram, fichas retiradas saem e **Disponível: N/Não** fica oculto. **S/Sim/Sob Consulta** significa disponível, conforme confirmação do responsável. Os valores vêm da linha Valor, sem inferências de preço.
 
-**Coleção especial: Sim** inclui o mesmo item na aba Coleções Especiais. As fotos vêm da célula Foto ou de arquivos correspondentes na subpasta Fotos. Os bytes originais são preservados em `assets/produtos-fichas/`. O sabonete de Mel está sem foto, conforme a ficha, e mostra um espaço neutro. Composição e detalhes aparecem na ficha aberta no site.
+**Coleção especial: Sim** inclui o mesmo item na aba Coleções Especiais. As fotos vêm da célula Foto ou de arquivos correspondentes na subpasta Fotos. Os bytes originais são preservados em `assets/produtos-fichas/`. O sabonete de Mel está sem foto, conforme a ficha; nesse caso, a interface mostra a caricatura do Manu com a mensagem “Foto em breve. Qualidade garantida.” dentro da própria imagem. A ilustração é compartilhada pelos produtos sem foto e não substitui fotografias fornecidas. Composição e detalhes aparecem na ficha aberta no site.
 
 O publicador atualiza os arquivos gerados e as cópias locais antes do commit. O site publicado lê somente o catálogo gerado: não acessa pastas locais do proprietário. Os DOCX, relatórios e importador não são publicados. Uma ficha inválida interrompe a leitura e preserva o último catálogo. As 30 fichas atuais substituem os 26 registros anteriores.
 

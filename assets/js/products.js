@@ -32,7 +32,7 @@ window.MANU = {
       "price": 15.0,
       "available": true,
       "specialCollection": false,
-      "image": "assets/produtos-fichas/46e9c4b5fb6aab0bc135534a.jpg",
+      "image": "assets/produtos-fichas/b1f6809356c2aa990af4c89b.png",
       "description": "Frutado e adocicado, combina frescor e doçura em um aroma tropical e marcante. Uma experiência de banho perfumada e envolvente.",
       "detail": "Frutado e adocicado, combina frescor e doçura em um aroma tropical e marcante. Uma experiência de banho perfumada e envolvente.",
       "composition": "Base Glicerinada, Lauril líquido, Essência de Açaí, Pó de beterraba.",

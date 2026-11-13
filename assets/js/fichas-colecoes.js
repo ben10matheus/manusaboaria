@@ -39,10 +39,22 @@
     function photo(product) {
       const frame = element('div', 'collection-product-photo');
       function placeholder() {
-        const label = element('div', 'product-photo-placeholder', 'Foto em breve');
-        label.setAttribute('role', 'img');
-        label.setAttribute('aria-label', 'Foto em breve de ' + product.name);
-        frame.replaceChildren(label);
+        const component = element('div', 'product-photo-placeholder photo-coming-soon');
+        const description = 'Caricatura do Manu com aviso: Foto em breve. Qualidade garantida. A foto de ' + product.name + ' ainda não está disponível.';
+        const art = element('img', 'photo-coming-soon-art');
+        art.src = 'assets/images/manu-foto-em-breve.png';
+        art.alt = description;
+        art.width = 1122;
+        art.height = 1402;
+        art.loading = 'lazy';
+        art.decoding = 'async';
+        art.addEventListener('error', () => {
+          art.remove();
+          component.setAttribute('role', 'img');
+          component.setAttribute('aria-label', description);
+        }, { once: true });
+        component.append(art);
+        frame.replaceChildren(component);
       }
       const imagePath = text(product.image);
       if (!/^assets\/[^?#\\]+$/i.test(imagePath) || imagePath.split('/').includes('..')) {

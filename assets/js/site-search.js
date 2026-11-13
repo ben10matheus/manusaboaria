@@ -81,6 +81,20 @@
     function productLink(product, query) {
       const link = element('a', 'site-autocomplete-result');
       link.href = searchURL(query, product.id);
+      function placeholder() {
+        const frame = element('span', 'site-autocomplete-thumb site-autocomplete-placeholder site-autocomplete-photo-placeholder product-photo-placeholder photo-coming-soon photo-coming-soon--compact');
+        frame.setAttribute('aria-hidden', 'true');
+        const art = element('img', 'photo-coming-soon-art');
+        art.src = 'assets/images/manu-foto-em-breve.png';
+        art.alt = '';
+        art.width = 1122;
+        art.height = 1402;
+        art.loading = 'lazy';
+        art.decoding = 'async';
+        art.addEventListener('error', () => art.remove(), { once: true });
+        frame.append(art);
+        return frame;
+      }
       if (typeof product.image === 'string' && product.image.trim()) {
         const photo = element('img', 'site-autocomplete-thumb');
         photo.src = product.image;
@@ -89,12 +103,9 @@
         photo.height = 48;
         photo.loading = 'lazy';
         photo.decoding = 'async';
+        photo.addEventListener('error', () => photo.replaceWith(placeholder()), { once: true });
         link.append(photo);
-      } else {
-        const placeholder = element('span', 'site-autocomplete-thumb site-autocomplete-placeholder site-autocomplete-photo-placeholder', 'Foto em breve');
-        placeholder.setAttribute('aria-hidden', 'true');
-        link.append(placeholder);
-      }
+      } else link.append(placeholder());
       const copy = element('span', 'site-autocomplete-product');
       const price = typeof product.price === 'number' && Number.isFinite(product.price) && product.price >= 0
         ? currency.format(product.price) : 'Sob consulta';
