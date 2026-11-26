@@ -24,20 +24,7 @@
 .collections-toolbar select{font:inherit;color:var(--ink);background:transparent;border:0;padding:10px 24px 10px 8px;max-width:220px}
 .collections-groups{display:grid;gap:48px}
 .collection-group-title{font-family:var(--serif);font-size:32px;font-style:normal;line-height:1.3;letter-spacing:-.5px;margin-bottom:23px}
-.collections-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.collection-product-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid rgba(24,167,173,.18);border-radius:18px;overflow:hidden}
-.collection-product-view{display:block;width:100%;padding:0;border:0;background:#f7f4ef;color:inherit;text-align:left;cursor:pointer}
-.collection-product-photo{display:grid;place-items:center;position:relative;aspect-ratio:4/5;background:#f7f4ef;overflow:hidden}
-.collection-product-photo img{display:block;width:100%;height:100%;object-fit:contain}
-.collection-product-photo>.product-photo-placeholder{width:100%;height:100%}
-.collection-product-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:25px 23px}
-.collection-product-category{font-size:11px;line-height:1.6;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:11px}
-.collection-product-title{font-family:var(--serif);font-size:29px;font-style:normal;line-height:1.2;letter-spacing:-.5px;overflow-wrap:anywhere}
-.collection-product-name{display:block;font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;text-align:left;padding:0;cursor:pointer}
-.collection-product-description{font-size:14px;line-height:1.8;color:var(--muted);margin-top:16px}
-.collection-product-size{font-size:13px;line-height:1.7;color:var(--muted);margin-top:14px}
-.collection-product-price{font-size:18px;font-weight:600;margin-top:auto;padding-top:24px}
-.collection-product-copy>.button{width:100%;font-size:13px;gap:12px;margin-top:20px;padding-inline:16px;text-align:center;color:#fff;background:var(--teal)}
+
 .collections-note{max-width:810px;text-align:center;font-size:14px;line-height:1.8;color:var(--muted);margin:32px auto 0}
 .noel-closing{text-align:center;margin-top:66px;padding:48px 35px;border-radius:28px;background:linear-gradient(125deg,rgba(209,235,231,.5),#fff6ed 70%,rgba(240,131,156,.12))}
 .noel-closing p{max-width:670px;margin-inline:auto}
@@ -46,6 +33,5 @@
 .collections-empty p{font-size:16px;line-height:1.8;color:var(--muted);margin-top:20px;max-width:560px}
 .collections-empty .button{margin-top:29px}
 .events-page .dialog-product-image{object-fit:contain;align-self:center;justify-self:center}
-@media(max-width:1000px){.noel-hero-copy{padding:42px 30px}.noel-hero h2{font-size:68px}.noel-subtitle{font-size:24px}.collections-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}}
+@media(max-width:1000px){.noel-hero-copy{padding:42px 30px}.noel-hero h2{font-size:68px}.noel-subtitle{font-size:24px}}
 @media(max-width:720px){.collections-main{padding-block:30px 55px}.collections-heading{margin-bottom:20px}.noel-hero{grid-template-columns:1fr;border-radius:23px}.noel-hero-copy{padding:38px 25px}.noel-hero h2{font-size:68px;margin-top:15px}.noel-subtitle{font-size:25px;margin-top:19px}.noel-description{font-size:15px}.noel-hero .button{width:100%;font-size:13px;padding-inline:18px;gap:14px}.noel-hero-photo img{height:auto}.noel-intro{margin-block:45px 36px}.noel-intro>p:last-child,.noel-closing p{font-size:15px}.collections-products,.collections-products-heading{scroll-margin-top:100px}.collections-toolbar{align-items:flex-start;flex-direction:column;gap:10px;font-size:13px;padding-block:16px}.collections-toolbar label{width:100%;justify-content:space-between}.collections-toolbar select{max-width:200px}.collection-group-title{font-size:30px}.noel-closing{margin-top:45px;padding:35px 23px;border-radius:23px}.collections-note{font-size:13px}.collections-empty{min-height:360px;padding:40px 23px;border-radius:23px}.collections-empty h2{font-size:35px}.collections-empty p{font-size:15px;margin-top:18px}.collections-empty .button{width:100%;font-size:12px;padding-inline:15px;gap:14px}}
-@media(max-width:560px){.collections-grid{grid-template-columns:1fr;gap:23px}.collection-product-copy{padding:23px}.collection-product-title{font-size:29px}.collection-product-photo{aspect-ratio:1}.collection-product-photo img{height:100%}}

@@ -279,6 +279,14 @@
       return article;
     }
 
+    // Collections reuse the same cards, canonical products and cart actions.
+    window.ManuCatalog = {
+      createCard(id) {
+        const product = productMap.get(id);
+        return product ? makeCard(product) : null;
+      }
+    };
+
     function hasCatalogGroup(value) {
       return typeof value === 'string' && Object.prototype.hasOwnProperty.call(catalogGroups, value);
     }
