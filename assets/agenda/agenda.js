@@ -1,5 +1,5 @@
 window.MANU_LOCAIS = {
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-26",
   "whatsapp": "5541999863000",
   "fixos": [
     {
@@ -58,6 +58,19 @@ window.MANU_LOCAIS = {
       "observacao": "O Manu também está na Primavera da Osório! Venha escolher um cuidado para você ou para presentear. Confirme a posição da nossa barraca pelo WhatsApp.",
       "mapa": "Praça General Osório, Centro, Curitiba, PR",
       "fonte": "https://www.curitiba.pr.gov.br/noticias/feiras-especiais-da-primavera-e-da-crianca-comecam-nesta-sexta/85216",
+      "publicar": true
+    },
+    {
+      "id": "natal-santos-andrade-2026",
+      "nome": "Feira Especial de Natal",
+      "inicio": "2026-11-24",
+      "fim": "2026-12-23",
+      "local": "Praça Santos Andrade — em frente ao prédio histórico da UFPR",
+      "endereco": "Praça Santos Andrade, Centro · Curitiba/PR",
+      "horarios": "Segunda a sábado, das 10h às 21h. Domingos, das 14h às 20h.",
+      "observacao": "O Manu participa da Feira Especial de Natal. Confirme a localização da nossa barraca pelo WhatsApp.",
+      "mapa": "Praça Santos Andrade, Centro, Curitiba, PR",
+      "fonte": "https://www.curitiba.pr.gov.br/noticias/feira-de-natal-comeca-em-novo-endereco-com-variedade-de-presentes-e-expectativa-de-boas-vendas/86107",
       "publicar": true
     }
   ]

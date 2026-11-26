@@ -1,9 +1,11 @@
 /* Ajustes aprovados em outubro: navegação, notícias e pontos de contato. */
 :is(h1,h2,h3) em{font-style:normal!important}
 /* Mantém o botão acima do selo do Netlify, incluindo a área segura do celular. */
-.whatsapp-float{position:fixed;right:22px;bottom:calc(80px + env(safe-area-inset-bottom, 0px));z-index:35;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#287f82;color:#fff;border:1px solid rgba(255,255,255,.75);box-shadow:0 5px 20px #0002;transition:transform .2s,background .2s}
-.whatsapp-float:hover{background:#18a7ad;transform:translateY(-2px)}
-.whatsapp-float svg{width:29px;height:29px;stroke-width:1.6}
+.whatsapp-float{position:fixed;right:22px;bottom:calc(80px + env(safe-area-inset-bottom, 0px));z-index:35;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 19px;border:1px solid #287f82;border-radius:999px;background:#287f82;color:#fff;font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.2;letter-spacing:0;text-decoration:none;white-space:nowrap;box-shadow:0 6px 20px rgba(25,93,98,.16);transition:transform .2s,background .2s,box-shadow .2s}
+.whatsapp-float:hover{background:#216b6e;border-color:#216b6e;color:#fff;transform:translateY(-2px);box-shadow:0 8px 24px rgba(25,93,98,.22)}
+.whatsapp-float:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.whatsapp-float svg{display:block;width:24px;height:24px;flex:0 0 24px;fill:currentColor;stroke:none}
+.whatsapp-float-label{font:inherit;color:inherit}
 body:has(dialog[open]) .whatsapp-float{visibility:hidden}
 .footer{padding-bottom:65px}
 .footer-top{grid-template-columns:1.35fr 1fr 1.1fr;gap:50px}
@@ -32,8 +34,8 @@ body:has(dialog[open]) .whatsapp-float{visibility:hidden}
 .visit-banner .button{flex-shrink:0}
 .cozy-header .desktop-nav{gap:14px}
 @media(max-width:1050px){.cards-track{grid-auto-columns:calc((100% - 20px)/2)}.footer-top{gap:32px}}
-@media(max-width:740px){.cards-track{grid-auto-columns:82%;gap:16px}.news-card h3{font-size:25px}.news-card-copy{padding:20px}.news-section .section-heading p:not(.eyebrow){font-size:15px}.home .visit-banner>.container{display:block}.home .visit-banner .button{margin-top:27px;width:100%}.footer-top{grid-template-columns:1fr 1fr;gap:30px}.footer-top>div:first-child{grid-column:1/-1}.whatsapp-float{right:17px;width:51px;height:51px}}
-@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}}
+@media(max-width:740px){.cards-track{grid-auto-columns:82%;gap:16px}.news-card h3{font-size:25px}.news-card-copy{padding:20px}.news-section .section-heading p:not(.eyebrow){font-size:15px}.home .visit-banner>.container{display:block}.home .visit-banner .button{margin-top:27px;width:100%}.footer-top{grid-template-columns:1fr 1fr;gap:30px}.footer-top>div:first-child{grid-column:1/-1}.whatsapp-float{right:17px;width:52px;height:52px;min-height:52px;padding:0;gap:0}.whatsapp-float-label{display:none}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}.whatsapp-float:hover{transform:none}}
 /* Sacola vazia aprovada nos Ajustes 3. */
 .cart-empty-illustration{display:block;width:66px;height:66px;margin:0 auto 24px;fill:none;stroke:#18a7ad;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .cart-empty .button-primary{color:#fff}
