@@ -24,6 +24,8 @@
     const cartDialog = $('cart-dialog');
     const productContent = $('product-content');
     const toast = $('toast');
+    const year = $('current-year');
+    if (year) year.textContent = String(new Date().getFullYear());
     let toastTimer;
     let previousOverflow = null;
     let selectedProduct = null;
@@ -624,7 +626,7 @@
       updateCheckout();
     }
 
-    [grid, similarGrid].filter(Boolean).forEach(productGrid => productGrid.addEventListener('click', event => {
+    [grid, similarGrid, $('collections-grid')].filter(Boolean).forEach(productGrid => productGrid.addEventListener('click', event => {
       const button = event.target.closest('button[data-product-id]');
       if (!button || !productGrid.contains(button)) return;
       const product = productMap.get(button.dataset.productId);

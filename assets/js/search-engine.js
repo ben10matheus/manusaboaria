@@ -59,7 +59,7 @@
   function makeRecord(product, index) {
     const groups = Array.isArray(product.groups) ? product.groups.filter(group => typeof group === 'string') : [];
     const fields = [
-      [product.name, 120], [product.categoryLabel, 55], [product.category, 45],
+      [product.name, 120], [product.categoryLabel, 55], [product.category, 45], [product.collectionName, 40],
       [product.type, 45], [groups.map(group => groupAliases[group] || group).join(' '), 28],
       [product.description, 35], [product.size, 25],
       [categoryAliases[product.category] || '', 28], [productAliases[product.id] || '', 38],

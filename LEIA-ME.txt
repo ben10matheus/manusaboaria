@@ -1,9 +1,10 @@
 MANU SABOARIA — SITE PRONTO PARA PUBLICAR
-Preparado em 15/10/2026. Atualizado em 13/11/2026 conforme Ajustes 4, Ajustes 5 e fichas de produtos.
+Preparado em 15/10/2026. Atualizado em 26/11/2026 com a coleção Casa do Noel.
 
-Esta pasta contém o site completo. O catálogo atual tem 30 sabonetes com ficha,
-29 fotos originais e um item sem foto (Mel). Coleções Especiais mostra somente
-fichas disponíveis marcadas com Coleção especial: Sim; atualmente não há nenhuma.
+Esta pasta contém o site completo. A fonte atual reúne 43 fichas: 30 sabonetes
+e 13 itens Casa do Noel com Coleção especial Sim e Disponível S. Desses 13,
+12 têm preço numérico e a Esfera de sabonetes continua sob consulta. Mel mantém
+a foto vazia na ficha e a ilustração de aviso na interface.
 
 PASTA PRINCIPAL EM C:\manu
 
@@ -136,7 +137,8 @@ As fontes locais Cardo, Belleza e Arimo ficam em assets/fonts.
 Os ajustes da marca ficam em assets/css/marca.css e assets/css/fonts.css.
 
 A aba Coleções Especiais continua no arquivo eventos-especiais.html.
-A coleção de abertura agora é Hortifruti do Manu, com os textos fornecidos
+REGISTRO HISTÓRICO DE OUTUBRO, SUPERADO PELAS FICHAS ATUAIS
+Naquela versão, a coleção de abertura era Hortifruti do Manu, com os textos fornecidos
 em Ajustes 2.pdf. Reutiliza fotos reais já preservadas em assets/galeria:
 photo-026.webp no banner e photo-032.webp, photo-037.webp, photo-038.webp,
 photo-080.webp nos quatro cards. Morango, Maracujá, Limão e Frutinhas para
@@ -226,9 +228,10 @@ Preserve também a fotografia real do Manu e todos os demais arquivos do site.
 O DOCX de referência e as ferramentas de edição não fazem parte da publicação.
 
 Para publicar pelos lotes já preparados, use a pasta Manu Saboaria - GitHub:
-SITE-COMPLETO guarda a cópia completa; LOTE-1, LOTE-2 e LOTE-3 preservam os
-caminhos originais e têm menos de 100 arquivos cada. Entre em cada lote e
-envie seu CONTEÚDO para a raiz do repositório, fazendo um commit entre envios.
+SITE-COMPLETO guarda todos os arquivos. LOTE-1, LOTE-2 e LOTE-3 preservam
+os caminhos anteriores, com até 99 arquivos cada, mas NÃO formam o site inteiro.
+Consulte AVISO-LOTES-MANUAIS.txt para os caminhos que ficaram de fora dos lotes.
+Para envio completo, use PUBLICAR-NO-GITHUB.cmd ou SITE-COMPLETO.
 Nenhum lote isolado é um site completo ou uma pasta de prévia.
 ATUALIZAR-AGORA contém somente os arquivos a substituir no site já publicado.
 O editor privado ATUALIZAR-FEIRAS.html fica fora de todos esses envios.
@@ -381,6 +384,32 @@ pode variar e pede consultar os Stories no dia. O Empório usa Terça a domingo
 e "Encontre as criações da marca Manu Saboaria na loja do Empório, box 304,
 dentro do Mercado.". Endereços, horários e a foto original foram preservados.
 O editor de feiras, os PDFs e as fichas de produtos continuam fora da publicação.
+
+NATAL 2026 — FONTE ATUAL E PUBLICAÇÃO COMPLETA
+
+A fonte privada permanece C:\manu\Manu Saboaria\Fichas dos produtos.
+São 43 fichas: os 30 sabonetes e 13 itens Casa do Noel. Os 13 itens de Natal
+usam Coleção especial Sim e Disponível S. São 12 preços numéricos e a Esfera
+de sabonetes sob consulta. Nome da coleção e Ordem na coleção são opcionais;
+Casa do Noel usa as ordens 1 a 13. Não invente dados para campos ausentes.
+
+O publicador relê todas as fichas, gera o catálogo e atualiza as cópias.
+Fichas retiradas ou Disponível N deixam de ser exibidas. Os arquivos privados,
+relatórios e fotos de origem não são enviados como ferramentas para visitantes.
+
+A quantidade de arquivos ultrapassa a capacidade dos três lotes de 99.
+SITE-COMPLETO continua integral. Os lotes preservam caminhos e associações,
+mas não são o conjunto completo; AVISO-LOTES-MANUAIS.txt lista o excedente
+fora do site. Fotos não são apagadas e não se cria LOTE-4 nem um novo ZIP.
+ATUALIZAR-AGORA mantém os arquivos novos/alterados acumulados, inclusive o
+excedente dos lotes. Não o abra como prévia e não pressuponha um único upload.
+Para publicação completa, use PUBLICAR-NO-GITHUB.cmd. No Netlify manual,
+envie somente SITE-COMPLETO ou site, sem lotes, avisos externos ou histórico.
+
+O backup verificado antes da coleção está em:
+C:\manu\Manu Saboaria\historico\backup-antes-do-natal-2026-11-26_132238
+Preserve-o para recuperação e mantenha-o fora da publicação.
+Os blocos históricos acima não restauram ofertas antigas sem ficha atual.
 
 COMO NOS ENCONTRAR — AGENDA
 
