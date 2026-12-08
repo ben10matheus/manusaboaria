@@ -57,6 +57,42 @@ window.MANU = {
       "size": "1 unidade"
     },
     {
+      "id": "alegriainfantil100ml",
+      "name": "Água Perfumada de Alegria Infantil",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/8247131a74df9435ee3460cc.jpg",
+      "description": "Fragrância delicada, leve e adocicada, com um perfil alegre e descontraído para perfumar o dia a dia.",
+      "detail": "Fragrância delicada, leve e adocicada, com um perfil alegre e descontraído para perfumar o dia a dia.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Mamãe e Bebê, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "alegriainfantil250ml",
+      "name": "Água Perfumada de Alegria Infantil",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/0f923cc3d23695169ce17078.jpg",
+      "description": "Fragrância delicada, leve e adocicada, com um perfil alegre e descontraído para perfumar o dia a dia.",
+      "detail": "Fragrância delicada, leve e adocicada, com um perfil alegre e descontraído para perfumar o dia a dia.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Mamãe e Bebê, Renex 95.",
+      "size": "250 ml"
+    },
+    {
       "id": "argilarosa",
       "name": "Sabonete de Argila Rosa",
       "category": "sabonetes",
@@ -129,6 +165,42 @@ window.MANU = {
       "size": "1 unidade"
     },
     {
+      "id": "aveiaeamendoas100ml",
+      "name": "Água Perfumada de Aveia e Amêndoas",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/a3a6d6a36f261e14af72ff1d.jpg",
+      "description": "Fragrância delicada e aconchegante, com notas cremosas e suaves e um toque levemente adocicado.",
+      "detail": "Fragrância delicada e aconchegante, com notas cremosas e suaves e um toque levemente adocicado.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Aveia e Amêndoas, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "aveiaeamendoas250ml",
+      "name": "Água Perfumada de Aveia e Amêndoas",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/81dc155a866bc40d82d99cbf.jpg",
+      "description": "Fragrância delicada e aconchegante, com notas cremosas e suaves e um toque levemente adocicado.",
+      "detail": "Fragrância delicada e aconchegante, com notas cremosas e suaves e um toque levemente adocicado.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Aveia e Amêndoas, Renex 95.",
+      "size": "250 ml"
+    },
+    {
       "id": "babosa",
       "name": "Sabonete de Babosa",
       "category": "sabonetes",
@@ -145,6 +217,42 @@ window.MANU = {
       "detail": "Conhecida por suas propriedades hidratantes e pela sensação de frescor e conforto que proporciona, a babosa é um ingrediente tradicional nos cuidados com a pele.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Capim Limão.",
       "size": "1 unidade"
+    },
+    {
+      "id": "bambu100ml",
+      "name": "Água Perfumada de Bambu",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/c6bc9a520dc54e50421adc11.jpg",
+      "description": "Fragrância verde, fresca e leve, com perfil natural e discreto, inspirada na sensação de contato com a natureza.",
+      "detail": "Fragrância verde, fresca e leve, com perfil natural e discreto, inspirada na sensação de contato com a natureza.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Bambu, Renex 95, Pigmento verde.",
+      "size": "100 ml"
+    },
+    {
+      "id": "bambu250ml",
+      "name": "Água Perfumada de Bambu",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/13c2e553eed0a9d5f9e19e3a.jpg",
+      "description": "Fragrância verde, fresca e leve, com perfil natural e discreto, inspirada na sensação de contato com a natureza.",
+      "detail": "Fragrância verde, fresca e leve, com perfil natural e discreto, inspirada na sensação de contato com a natureza.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Bambu, Renex 95, Pigmento verde.",
+      "size": "250 ml"
     },
     {
       "id": "banhodafortuna",
@@ -199,6 +307,42 @@ window.MANU = {
       "detail": "A doçura envolvente da baunilha encontra o toque tropical e cremoso do coco, criando uma combinação de aromas aconchegantes e suaves.",
       "composition": "Base Glicerinada, Lauril líquido, Essência de Baunilha, Óleo de coco extravirgem, Essência de Coco, Mica dourada.",
       "size": "1 unidade"
+    },
+    {
+      "id": "baunilhaecoco100ml",
+      "name": "Água Perfumada de Baunilha e Coco",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/3306bfef11f039a62db048e0.jpg",
+      "description": "Combina a doçura aconchegante da baunilha com as notas cremosas e tropicais do coco.",
+      "detail": "Combina a doçura aconchegante da baunilha com as notas cremosas e tropicais do coco.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Baunilha e Coco, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "baunilhaecoco250ml",
+      "name": "Água Perfumada de Baunilha e Coco",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/8b474719f993290a01f33de6.jpg",
+      "description": "Combina a doçura aconchegante da baunilha com as notas cremosas e tropicais do coco.",
+      "detail": "Combina a doçura aconchegante da baunilha com as notas cremosas e tropicais do coco.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Baunilha e Coco, Renex 95.",
+      "size": "250 ml"
     },
     {
       "id": "bergamota",
@@ -273,6 +417,42 @@ window.MANU = {
       "size": "1 unidade"
     },
     {
+      "id": "canela100ml",
+      "name": "Água Perfumada de Canela",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/6390868bfbeaa1aedc0f4260.jpg",
+      "description": "Fragrância especiada, quente e marcante, com um toque naturalmente adocicado e um perfil intenso e envolvente.",
+      "detail": "Fragrância especiada, quente e marcante, com um toque naturalmente adocicado e um perfil intenso e envolvente.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Canela, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "canela250ml",
+      "name": "Água Perfumada de Canela",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/cbd304bc53befc4dc7c9f949.jpg",
+      "description": "Fragrância especiada, quente e marcante, com um toque naturalmente adocicado e um perfil intenso e envolvente.",
+      "detail": "Fragrância especiada, quente e marcante, com um toque naturalmente adocicado e um perfil intenso e envolvente.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Canela, Renex 95.",
+      "size": "250 ml"
+    },
+    {
       "id": "capimlimao",
       "name": "Sabonete de Capim Limão",
       "category": "sabonetes",
@@ -289,6 +469,42 @@ window.MANU = {
       "detail": "As notas cítricas e herbais se unem em um aroma fresco, leve e revigorante, que desperta os sentidos e traz energia ao banho.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Aloe Vera, Essência de Capim Limão, Pigmento verde.",
       "size": "1 unidade"
+    },
+    {
+      "id": "capimlimao100ml",
+      "name": "Água Perfumada de Capim Limão",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/1c0f6747cf018dc27704c0a7.jpg",
+      "description": "Combina notas cítricas e herbais em uma fragrância fresca e aromática, com perfil natural e cheio de personalidade.",
+      "detail": "Combina notas cítricas e herbais em uma fragrância fresca e aromática, com perfil natural e cheio de personalidade.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Capim Limão, Renex 95, Pigmento verde.",
+      "size": "100 ml"
+    },
+    {
+      "id": "capimlimao250ml",
+      "name": "Água Perfumada de Capim Limão",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/71cbc72988b2f7bd5573f768.png",
+      "description": "Combina notas cítricas e herbais em uma fragrância fresca e aromática, com perfil natural e cheio de personalidade.",
+      "detail": "Combina notas cítricas e herbais em uma fragrância fresca e aromática, com perfil natural e cheio de personalidade.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Capim Limão, Renex 95, Pigmento verde.",
+      "size": "250 ml"
     },
     {
       "id": "carvaoativado",
@@ -327,6 +543,348 @@ window.MANU = {
       "size": "1 unidade"
     },
     {
+      "id": "cerejaeavela100ml",
+      "name": "Água Perfumada de Cereja e Avelã",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/7525aa501caeaa47d9c73edf.jpg",
+      "description": "Combina notas frutadas e adocicadas de cereja com o toque cremoso e aconchegante da avelã.",
+      "detail": "Combina notas frutadas e adocicadas de cereja com o toque cremoso e aconchegante da avelã.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Cereja e Avelã, Renex 95, Pigmento vermelho.",
+      "size": "100 ml"
+    },
+    {
+      "id": "cerejaeavela250ml",
+      "name": "Água Perfumada de Cereja e Avelã",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/f6d74aa0e00c5f49987bac3c.jpg",
+      "description": "Combina notas frutadas e adocicadas de cereja com o toque cremoso e aconchegante da avelã.",
+      "detail": "Combina notas frutadas e adocicadas de cereja com o toque cremoso e aconchegante da avelã.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Cereja e Avelã, Renex 95, Pigmento vermelho.",
+      "size": "250 ml"
+    },
+    {
+      "id": "chabranco100ml",
+      "name": "Água Perfumada de Chá Branco",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/87af3ce9fac694efd7dd65c2.jpg",
+      "description": "Fragrância delicada e sofisticada, com notas suaves e frescas em um perfil elegante, equilibrado e discreto.",
+      "detail": "Fragrância delicada e sofisticada, com notas suaves e frescas em um perfil elegante, equilibrado e discreto.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Chá Branco, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "chabranco250ml",
+      "name": "Água Perfumada de Chá Branco",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/7ee36a494c4a34bd8c8939a9.jpg",
+      "description": "Fragrância delicada e sofisticada, com notas suaves e frescas em um perfil elegante, equilibrado e discreto.",
+      "detail": "Fragrância delicada e sofisticada, com notas suaves e frescas em um perfil elegante, equilibrado e discreto.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Chá Branco, Renex 95.",
+      "size": "250 ml"
+    },
+    {
+      "id": "citrolume100ml",
+      "name": "Água Perfumada de Citrolume",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância cítrica, fresca e vibrante, com um perfil luminoso e marcante para quem aprecia aromas cheios de frescor.",
+      "detail": "Fragrância cítrica, fresca e vibrante, com um perfil luminoso e marcante para quem aprecia aromas cheios de frescor.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Citronela, Renex 95, Pigmento verde.",
+      "size": "100 ml"
+    },
+    {
+      "id": "citrolume250ml",
+      "name": "Água Perfumada de Citrolume",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância cítrica, fresca e vibrante, com um perfil luminoso e marcante para quem aprecia aromas cheios de frescor.",
+      "detail": "Fragrância cítrica, fresca e vibrante, com um perfil luminoso e marcante para quem aprecia aromas cheios de frescor.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Citronela, Renex 95, Pigmento verde.",
+      "size": "250 ml"
+    },
+    {
+      "id": "entrepetalas100ml",
+      "name": "Água Perfumada de Entre Pétalas",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/a9c4f5a5513a820994328cf3.jpg",
+      "description": "Fragrância floral delicada e envolvente, com perfil romântico e elegante, marcada por suavidade e charme.",
+      "detail": "Fragrância floral delicada e envolvente, com perfil romântico e elegante, marcada por suavidade e charme.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Rosa Damascena, Renex 95, Pigmento vermelho.",
+      "size": "100 ml"
+    },
+    {
+      "id": "entrepetalas250ml",
+      "name": "Água Perfumada de Entre Pétalas",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/e0200bfc87a8ff0365307ef8.png",
+      "description": "Fragrância floral delicada e envolvente, com perfil romântico e elegante, marcada por suavidade e charme.",
+      "detail": "Fragrância floral delicada e envolvente, com perfil romântico e elegante, marcada por suavidade e charme.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Rosa Damascena, Renex 95, Pigmento vermelho.",
+      "size": "250 ml"
+    },
+    {
+      "id": "flordecerejeira250ml",
+      "name": "Água Perfumada de Flor de Cerejeira",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância floral delicada, elegante e levemente adocicada, com um perfume suave e sofisticado para perfumar o ambiente.",
+      "detail": "Fragrância floral delicada, elegante e levemente adocicada, com um perfume suave e sofisticado para perfumar o ambiente.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Flor de Cerejeira, Renex 95, Pigmento rosa.",
+      "size": "250 ml"
+    },
+    {
+      "id": "flordefigo100ml",
+      "name": "Água Perfumada de Flor de Figo",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Combina notas florais delicadas com nuances frutadas e levemente adocicadas em uma fragrância suave e diferente.",
+      "detail": "Combina notas florais delicadas com nuances frutadas e levemente adocicadas em uma fragrância suave e diferente.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Flor de Figo, Renex 95, Pigmento roxo.",
+      "size": "100 ml"
+    },
+    {
+      "id": "flordefigo250ml",
+      "name": "Água Perfumada de Flor de Figo",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/cbc31095b8a8edb1df6e4aba.jpg",
+      "description": "Combina notas florais delicadas com nuances frutadas e levemente adocicadas em uma fragrância suave e diferente.",
+      "detail": "Combina notas florais delicadas com nuances frutadas e levemente adocicadas em uma fragrância suave e diferente.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Flor de Figo, Renex 95, Pigmento roxo.",
+      "size": "250 ml"
+    },
+    {
+      "id": "flordelaranjeira100ml",
+      "name": "Água Perfumada de Flor de Laranjeira",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/62b9ed14294b4858e06b41bd.jpg",
+      "description": "Fragrância floral delicada, com nuances cítricas e luminosas, que reúne frescor, elegância e um leve toque adocicado.",
+      "detail": "Fragrância floral delicada, com nuances cítricas e luminosas, que reúne frescor, elegância e um leve toque adocicado.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Flor de Laranjeira, Renex 95, Pigmento laranja.",
+      "size": "100 ml"
+    },
+    {
+      "id": "flordelaranjeira250ml",
+      "name": "Água Perfumada de Flor de Laranjeira",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância floral delicada, com nuances cítricas e luminosas, que reúne frescor, elegância e um leve toque adocicado.",
+      "detail": "Fragrância floral delicada, com nuances cítricas e luminosas, que reúne frescor, elegância e um leve toque adocicado.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Flor de Laranjeira, Renex 95, Pigmento laranja.",
+      "size": "250 ml"
+    },
+    {
+      "id": "floresta100ml",
+      "name": "Água Perfumada de Floresta",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância fresca, de perfil verde e natural, que remete à vegetação e reúne notas marcantes inspiradas na natureza.",
+      "detail": "Fragrância fresca, de perfil verde e natural, que remete à vegetação e reúne notas marcantes inspiradas na natureza.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Floresta, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "floresta250ml",
+      "name": "Água Perfumada de Floresta",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/82db6a00c9f10e9d57965a23.png",
+      "description": "Fragrância fresca, de perfil verde e natural, que remete à vegetação e reúne notas marcantes inspiradas na natureza.",
+      "detail": "Fragrância fresca, de perfil verde e natural, que remete à vegetação e reúne notas marcantes inspiradas na natureza.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Floresta, Renex 95.",
+      "size": "250 ml"
+    },
+    {
+      "id": "harmonia100ml",
+      "name": "Água Perfumada de Harmonia",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/11fd3558c4ed78011ef0a876.jpg",
+      "description": "Fragrância equilibrada e envolvente, que combina notas delicadas em um aroma suave e agradável.",
+      "detail": "Fragrância equilibrada e envolvente, que combina notas delicadas em um aroma suave e agradável.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Lavanda e Capim Limão, Renex 95, Pigmento roxo.",
+      "size": "100 ml"
+    },
+    {
+      "id": "harmonia250ml",
+      "name": "Água Perfumada de Harmonia",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância equilibrada e envolvente, que combina notas delicadas em um aroma suave e agradável.",
+      "detail": "Fragrância equilibrada e envolvente, que combina notas delicadas em um aroma suave e agradável.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Lavanda e Capim Limão, Renex 95, Pigmento roxo.",
+      "size": "250 ml"
+    },
+    {
+      "id": "jardimsecreto100ml",
+      "name": "Água Perfumada de Jardim Secreto",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/f969d04522eeab848c298781.png",
+      "description": "Fragrância floral delicada e envolvente, com um toque de mistério que inspira um jardim cheio de encanto.",
+      "detail": "Fragrância floral delicada e envolvente, com um toque de mistério que inspira um jardim cheio de encanto.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Verbena, Renex 95, Pigmento roxo.",
+      "size": "100 ml"
+    },
+    {
+      "id": "jardimsecreto250ml",
+      "name": "Água Perfumada de Jardim Secreto",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/686160e2a2853d1cc3bd203e.jpg",
+      "description": "Fragrância floral delicada e envolvente, com um toque de mistério que inspira um jardim cheio de encanto.",
+      "detail": "Fragrância floral delicada e envolvente, com um toque de mistério que inspira um jardim cheio de encanto.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Verbena, Renex 95, Pigmento roxo.",
+      "size": "250 ml"
+    },
+    {
       "id": "lavanda",
       "name": "Sabonete de Lavanda",
       "category": "sabonetes",
@@ -343,6 +901,78 @@ window.MANU = {
       "detail": "Com notas florais e herbais, apresenta um aroma clássico, suave e facilmente reconhecível, que deixa o banho delicadamente perfumado.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Lavanda, Essência de Lavanda, Pigmento roxo.",
       "size": "1 unidade"
+    },
+    {
+      "id": "lavanda100ml",
+      "name": "Água Perfumada de Lavanda",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/e1e945fa3d698f8120d205b0.jpg",
+      "description": "Aroma floral e herbal característico, com notas suaves que compõem uma fragrância clássica, delicada e tranquila.",
+      "detail": "Aroma floral e herbal característico, com notas suaves que compõem uma fragrância clássica, delicada e tranquila.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Lavanda, Renex 95, Pigmento roxo.",
+      "size": "100 ml"
+    },
+    {
+      "id": "lavanda250ml",
+      "name": "Água Perfumada de Lavanda",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/3741f672a33beb830db5cd0e.png",
+      "description": "Aroma floral e herbal característico, com notas suaves que compõem uma fragrância clássica, delicada e tranquila.",
+      "detail": "Aroma floral e herbal característico, com notas suaves que compõem uma fragrância clássica, delicada e tranquila.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Lavanda, Renex 95, Pigmento roxo.",
+      "size": "250 ml"
+    },
+    {
+      "id": "limaosiciliano100ml",
+      "name": "Água Perfumada de Limão Siciliano",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância cítrica, luminosa e marcante, com um perfil fresco e vibrante que ganha um toque de elegância.",
+      "detail": "Fragrância cítrica, luminosa e marcante, com um perfil fresco e vibrante que ganha um toque de elegância.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Limão Siciliano, Renex 95, Pigmento amarelo.",
+      "size": "100 ml"
+    },
+    {
+      "id": "limaosiciliano250ml",
+      "name": "Água Perfumada de Limão Siciliano",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância cítrica, luminosa e marcante, com um perfil fresco e vibrante que ganha um toque de elegância.",
+      "detail": "Fragrância cítrica, luminosa e marcante, com um perfil fresco e vibrante que ganha um toque de elegância.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Limão Siciliano, Renex 95, Pigmento amarelo.",
+      "size": "250 ml"
     },
     {
       "id": "macadamia",
@@ -379,6 +1009,42 @@ window.MANU = {
       "detail": "A doçura da manga se combina ao toque cítrico e vibrante do maracujá, criando uma combinação tropical de aromas frutados.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Lavanda, Essência de Manga, Essência de Maracujá, Pigmento amarelo e laranja, Sementes de maracujá.",
       "size": "1 unidade"
+    },
+    {
+      "id": "mangaja100ml",
+      "name": "Água Perfumada de Mangajá",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/37f3501a65cf381f45f85481.jpg",
+      "description": "Combina a doçura da manga com o toque cítrico e vibrante do maracujá em uma fragrância tropical e frutada.",
+      "detail": "Combina a doçura da manga com o toque cítrico e vibrante do maracujá em uma fragrância tropical e frutada.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Manga e Maracujá, Renex 95, Pigmento laranja.",
+      "size": "100 ml"
+    },
+    {
+      "id": "mangaja250ml",
+      "name": "Água Perfumada de Mangajá",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/4e8f1e7d6ec6310c13bb7c37.png",
+      "description": "Combina a doçura da manga com o toque cítrico e vibrante do maracujá em uma fragrância tropical e frutada.",
+      "detail": "Combina a doçura da manga com o toque cítrico e vibrante do maracujá em uma fragrância tropical e frutada.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Manga e Maracujá, Renex 95, Pigmento laranja.",
+      "size": "250 ml"
     },
     {
       "id": "maracuja",
@@ -451,6 +1117,42 @@ window.MANU = {
       "detail": "A doçura frutada do morango encontra o toque sofisticado do champagne em uma combinação elegante.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Amêndoas, Essência de Morango e Champagne, Óleo de coco extravirgem, Mica dourada, Mica bronze.",
       "size": "1 unidade"
+    },
+    {
+      "id": "morangoechampagne100ml",
+      "name": "Água Perfumada de Morango e Champagne",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/daea35c0ef8aa206a1acdc54.jpg",
+      "description": "Combina a doçura frutada e envolvente do morango com o toque sofisticado do champagne.",
+      "detail": "Combina a doçura frutada e envolvente do morango com o toque sofisticado do champagne.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Morango e Champagne, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "morangoechampagne250ml",
+      "name": "Água Perfumada de Morango e Champagne",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/95c123ff4d1e7761759dde03.png",
+      "description": "Combina a doçura frutada e envolvente do morango com o toque sofisticado do champagne.",
+      "detail": "Combina a doçura frutada e envolvente do morango com o toque sofisticado do champagne.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Morango e Champagne, Renex 95.",
+      "size": "250 ml"
     },
     {
       "id": "natal-agua-perfumada",
@@ -713,6 +1415,42 @@ window.MANU = {
       "collectionOrder": 11
     },
     {
+      "id": "oriental100ml",
+      "name": "Água Perfumada de Oriental",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/eb053db1785a9e9e2bea456e.jpg",
+      "description": "Fragrância de perfil quente e sofisticado, com notas envolventes e marcantes para quem aprecia aromas intensos e elegantes.",
+      "detail": "Fragrância de perfil quente e sofisticado, com notas envolventes e marcantes para quem aprecia aromas intensos e elegantes.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Patchouli com Canela, Renex 95.",
+      "size": "100 ml"
+    },
+    {
+      "id": "oriental250ml",
+      "name": "Água Perfumada de Oriental",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/3407ccd80f482cec7e8960dd.jpg",
+      "description": "Fragrância de perfil quente e sofisticado, com notas envolventes e marcantes para quem aprecia aromas intensos e elegantes.",
+      "detail": "Fragrância de perfil quente e sofisticado, com notas envolventes e marcantes para quem aprecia aromas intensos e elegantes.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Patchouli com Canela, Renex 95.",
+      "size": "250 ml"
+    },
+    {
       "id": "pitangapreta",
       "name": "Sabonete de Pitanga Preta",
       "category": "sabonetes",
@@ -729,6 +1467,42 @@ window.MANU = {
       "detail": "Com nuances adocicadas e um toque levemente ácido, apresenta uma fragrância frutada e intensa, de personalidade tropical e marcante.",
       "composition": "Base Glicerinada, Lauril líquido, Extrato de Aveia, Essência de Pitanga Preta, Pigmento vinho.",
       "size": "1 unidade"
+    },
+    {
+      "id": "pitangapreta100ml",
+      "name": "Água Perfumada de Pitanga Preta",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 25.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/2c5e62acc56345d147edd448.jpg",
+      "description": "Fragrância frutada intensa, com nuances adocicadas e um toque levemente ácido, de perfil tropical e marcante.",
+      "detail": "Fragrância frutada intensa, com nuances adocicadas e um toque levemente ácido, de perfil tropical e marcante.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Pitanga Preta, Renex 95, Pigmento vinho.",
+      "size": "100 ml"
+    },
+    {
+      "id": "pitangapreta250ml",
+      "name": "Água Perfumada de Pitanga Preta",
+      "category": "casa",
+      "categoryLabel": "Águas Perfumadas",
+      "groups": [
+        "casa"
+      ],
+      "type": "agua-perfumada",
+      "price": 47.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/221a8ffae613f594ee45379f.jpg",
+      "description": "Fragrância frutada intensa, com nuances adocicadas e um toque levemente ácido, de perfil tropical e marcante.",
+      "detail": "Fragrância frutada intensa, com nuances adocicadas e um toque levemente ácido, de perfil tropical e marcante.",
+      "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Pitanga Preta, Renex 95, Pigmento vinho.",
+      "size": "250 ml"
     },
     {
       "id": "pitaya",

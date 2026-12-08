@@ -105,6 +105,31 @@
       return span;
     }
 
+    function productVolume(product) {
+      const match = typeof product.size === 'string' && product.size.trim().match(/^(\d+(?:[.,]\d+)?)\s*ml$/i);
+      const amount = match ? Number(match[1].replace(',', '.')) : NaN;
+      return Number.isFinite(amount) && amount > 0 ? String(amount).replace('.', ',') + ' ml' : '';
+    }
+
+    function extraVolume(product) {
+      const volume = productVolume(product);
+      if (!volume) return '';
+      const amount = Number(volume.split(' ')[0].replace(',', '.'));
+      const named = Array.from(String(product.name || '').matchAll(/(\d+(?:[.,]\d+)?)\s*ml\b/gi))
+        .some(match => Number(match[1].replace(',', '.')) === amount);
+      return named ? '' : volume;
+    }
+
+    function productLabel(product) {
+      const volume = extraVolume(product);
+      return product.name + (volume ? ' (' + volume + ')' : '');
+    }
+
+    function volumeMetadata(product, value) {
+      const volume = extraVolume(product);
+      return volume ? volume + ' · ' + value : value;
+    }
+
     function isPriced(product) {
       return typeof product.price === 'number' && Number.isFinite(product.price) && product.price >= 0;
     }
@@ -131,7 +156,7 @@
     }
 
     function consultationMessage(product, quantity = 1) {
-      return 'Olá, Manu! Gostaria de saber mais sobre ' + product.name + (quantity > 1 ? ' (' + quantity + ' unidades)' : '')
+      return 'Olá, Manu! Gostaria de saber mais sobre ' + productLabel(product) + (quantity > 1 ? ' (' + quantity + ' unidades)' : '')
         + (isPriced(product) ? '. Pode confirmar a disponibilidade e as opções?' : '. Pode me passar o valor e as opções disponíveis?');
     }
 
@@ -236,7 +261,7 @@
       if (typeof product.image !== 'string' || !product.image.trim()) return photoPlaceholder(product, className, lazy, compact);
       const img = element('img', className);
       img.src = product.image;
-      img.alt = product.name;
+      img.alt = productLabel(product);
       img.width = 720;
       img.height = 720;
       img.decoding = 'async';
@@ -251,17 +276,18 @@
       imageButton.type = 'button';
       imageButton.dataset.productId = product.id;
       imageButton.dataset.action = 'view';
-      imageButton.setAttribute('aria-label', 'Ver detalhes de ' + product.name);
+      imageButton.setAttribute('aria-label', 'Ver detalhes de ' + productLabel(product));
       imageButton.append(productImage(product, 'product-photo'));
       const imageWrap = element('div', 'product-image-wrap');
       imageWrap.append(imageButton);
       const body = element('div', 'product-card-body');
-      body.append(element('p', 'product-category', product.categoryLabel || product.category));
+      body.append(element('p', 'product-category', [product.categoryLabel || product.category, extraVolume(product)].filter(Boolean).join(' · ')));
       const name = element('h3', 'product-name');
       const nameButton = element('button', 'product-name-button', product.name);
       nameButton.type = 'button';
       nameButton.dataset.action = 'view';
       nameButton.dataset.productId = product.id;
+      if (productVolume(product)) nameButton.setAttribute('aria-label', 'Ver detalhes de ' + productLabel(product));
       name.append(nameButton);
       body.append(name, element('p', 'product-desc', product.description));
       const footer = element('div', 'product-card-footer');
@@ -270,7 +296,7 @@
       add.type = 'button';
       add.dataset.action = canPurchase(product) ? 'add' : 'view';
       add.dataset.productId = product.id;
-      add.setAttribute('aria-label', canPurchase(product) ? 'Adicionar ' + product.name + ' à sacola' : 'Consultar ' + product.name);
+      add.setAttribute('aria-label', canPurchase(product) ? 'Adicionar ' + productLabel(product) + ' à sacola' : 'Consultar ' + productLabel(product));
       add.title = canPurchase(product) ? 'Adicionar à sacola' : 'Consultar produto';
       add.append(icon(canPurchase(product) ? 'plus' : 'whatsapp'));
       footer.append(add);
@@ -491,17 +517,18 @@
       const purchase = element('div', 'product-purchase');
       const quantity = element('div', 'quantity-control');
       quantity.setAttribute('role', 'group');
-      quantity.setAttribute('aria-label', 'Quantidade');
-      const decrease = quantityButton('decrease', 'Diminuir quantidade');
+      quantity.setAttribute('aria-label', productVolume(product) ? 'Quantidade de ' + productLabel(product) : 'Quantidade');
+      const decrease = quantityButton('decrease', productVolume(product) ? 'Diminuir quantidade de ' + productLabel(product) : 'Diminuir quantidade');
       decrease.disabled = true;
       const value = element('output', 'quantity-value', '1');
       value.id = 'product-quantity';
       value.setAttribute('aria-live', 'polite');
-      quantity.append(decrease, value, quantityButton('increase', 'Aumentar quantidade'));
+      quantity.append(decrease, value, quantityButton('increase', productVolume(product) ? 'Aumentar quantidade de ' + productLabel(product) : 'Aumentar quantidade'));
       purchase.append(quantity);
       if (canPurchase(product)) {
         const add = element('button', 'button button-primary product-dialog-add', 'Adicionar à sacola');
         add.type = 'button';
+        if (productVolume(product)) add.setAttribute('aria-label', 'Adicionar ' + productLabel(product) + ' à sacola');
         add.prepend(icon('bag'));
         add.addEventListener('click', () => {
           closeDialog(productDialog);
@@ -511,6 +538,7 @@
       } else {
         const consult = element('a', 'button button-primary product-dialog-consult', 'Consultar no WhatsApp');
         consult.id = 'product-consult-link';
+        if (productVolume(product)) consult.setAttribute('aria-label', 'Consultar ' + productLabel(product) + ' pelo WhatsApp');
         consult.href = whatsappURL(consultationMessage(product));
         consult.target = '_blank';
         consult.rel = 'noopener noreferrer';
@@ -536,7 +564,7 @@
       else state.cart.push({ id, quantity: next });
       saveCart();
       renderCart();
-      notify(next === previous ? 'Limite de 99 unidades por produto.' : product.name + ' adicionado à sacola.');
+      notify(next === previous ? 'Limite de 99 unidades por produto.' : productLabel(product) + ' adicionado à sacola.');
     }
 
     function cartTotal() {
@@ -547,7 +575,7 @@
       const lines = ['Olá, Manu! Gostaria de fazer este pedido:', ''];
       state.cart.forEach(item => {
         const product = productMap.get(item.id);
-        lines.push('• ' + item.quantity + ' × ' + product.name + ' — ' + priceLabel(product) + ' cada = ' + currency.format(product.price * item.quantity));
+        lines.push('• ' + item.quantity + ' × ' + productLabel(product) + ' — ' + priceLabel(product) + ' cada = ' + currency.format(product.price * item.quantity));
       });
       lines.push('', 'Subtotal dos produtos: ' + currency.format(cartTotal()));
       const notes = state.notes.trim();
@@ -600,22 +628,22 @@
           const row = element('div', 'cart-item');
           row.append(productImage(product, 'cart-item-image', true, true));
           const info = element('div', 'cart-item-info');
-          info.append(element('h3', 'cart-item-name', product.name), element('p', 'cart-item-unit', priceLabel(product) + ' / un.'));
+          info.append(element('h3', 'cart-item-name', product.name), element('p', 'cart-item-unit', volumeMetadata(product, priceLabel(product) + ' / un.')));
           const controls = element('div', 'cart-item-controls');
           const quantity = element('div', 'quantity-control cart-item-quantity');
           quantity.setAttribute('role', 'group');
-          quantity.setAttribute('aria-label', 'Quantidade de ' + product.name);
-          const decrease = quantityButton('decrease', 'Diminuir quantidade de ' + product.name, item.id);
+          quantity.setAttribute('aria-label', 'Quantidade de ' + productLabel(product));
+          const decrease = quantityButton('decrease', 'Diminuir quantidade de ' + productLabel(product), item.id);
           decrease.disabled = item.quantity <= 1;
           const value = element('span', 'quantity-value', item.quantity);
-          const increase = quantityButton('increase', 'Aumentar quantidade de ' + product.name, item.id);
+          const increase = quantityButton('increase', 'Aumentar quantidade de ' + productLabel(product), item.id);
           increase.disabled = item.quantity >= 99;
           quantity.append(decrease, value, increase);
           const remove = element('button', 'cart-item-remove');
           remove.type = 'button';
           remove.dataset.cartAction = 'remove';
           remove.dataset.productId = item.id;
-          remove.setAttribute('aria-label', 'Remover ' + product.name + ' da sacola');
+          remove.setAttribute('aria-label', 'Remover ' + productLabel(product) + ' da sacola');
           remove.title = 'Remover produto';
           remove.append(icon('trash'));
           controls.append(quantity, remove);

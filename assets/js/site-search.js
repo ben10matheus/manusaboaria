@@ -15,6 +15,21 @@
       return node;
     }
 
+    function productVolume(product) {
+      const match = typeof product.size === 'string' && product.size.trim().match(/^(\d+(?:[.,]\d+)?)\s*ml$/i);
+      const amount = match ? Number(match[1].replace(',', '.')) : NaN;
+      return Number.isFinite(amount) && amount > 0 ? String(amount).replace('.', ',') + ' ml' : '';
+    }
+
+    function extraVolume(product) {
+      const volume = productVolume(product);
+      if (!volume) return '';
+      const amount = Number(volume.split(' ')[0].replace(',', '.'));
+      const named = Array.from(String(product.name || '').matchAll(/(\d+(?:[.,]\d+)?)\s*ml\b/gi))
+        .some(match => Number(match[1].replace(',', '.')) === amount);
+      return named ? '' : volume;
+    }
+
     function searchURL(query, productId) {
       const params = new URLSearchParams();
       params.set('q', query);
@@ -110,7 +125,7 @@
       const price = typeof product.price === 'number' && Number.isFinite(product.price) && product.price >= 0
         ? currency.format(product.price) : 'Sob consulta';
       copy.append(element('span', 'site-autocomplete-name', String(product.name || 'Produto')));
-      copy.append(element('span', 'site-autocomplete-price', price));
+      copy.append(element('span', 'site-autocomplete-price', [extraVolume(product), price].filter(Boolean).join(' · ')));
       link.append(copy);
       return link;
     }
