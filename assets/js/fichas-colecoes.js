@@ -25,9 +25,7 @@
       if (!groups.has(key)) groups.set(key, { name, records: [] });
       groups.get(key).records.push({ product, index });
     });
-    const noelKey = 'casa do noel';
-    const hasNoel = groups.has(noelKey);
-    document.querySelectorAll('[data-noel-content]').forEach(node => { node.hidden = !hasNoel; });
+    const hasEditorial = Boolean(document.querySelector('[data-editorial-collection]'));
     const sort = document.getElementById('collections-sort');
     const count = document.getElementById('collections-count');
 
@@ -69,7 +67,6 @@
     function render() {
       const orderedGroups = Array.from(groups, ([key, group]) => ({ key, ...group }));
       orderedGroups.sort((a, b) => {
-        if (a.key === noelKey || b.key === noelKey) return a.key === noelKey ? -1 : 1;
         if (!a.key || !b.key) return !a.key ? 1 : -1;
         return 0;
       });
@@ -85,7 +82,7 @@
       }));
       if (count) count.textContent = products.length === 1 ? 'Mostrando 1 de 1 produto' : 'Mostrando ' + products.length + ' de ' + products.length + ' produtos';
       list.hidden = products.length === 0;
-      empty.hidden = products.length > 0;
+      empty.hidden = products.length > 0 || hasEditorial;
     }
 
     if (sort) sort.addEventListener('change', render);

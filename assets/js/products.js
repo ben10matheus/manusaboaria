@@ -381,6 +381,168 @@ window.MANU = {
       "size": "1 unidade"
     },
     {
+      "id": "bodysplashaura",
+      "name": "Body Splash Aura",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/efa57677703ed76c3b465beb.jpg",
+      "description": "Fragrância frutada e tropical, com notas cítricas e vibrantes que trazem uma sensação de frescor e leveza.",
+      "detail": "Fragrância frutada e tropical, com notas cítricas e vibrantes que trazem uma sensação de frescor e leveza.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashazzuro",
+      "name": "Body Splash Azzuro",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/0991cee948c6219171241402.jpg",
+      "description": "Fragrância fresca e aromática, com notas intensas e vibrantes que transmitem confiança, elegância e personalidade.",
+      "detail": "Fragrância fresca e aromática, com notas intensas e vibrantes que transmitem confiança, elegância e personalidade.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashceleste",
+      "name": "Body Splash Celeste",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância envolvente e sofisticada, com notas marcantes e um toque elegante que revela feminilidade e glamour.",
+      "detail": "Fragrância envolvente e sofisticada, com notas marcantes e um toque elegante que revela feminilidade e glamour.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashdelicata",
+      "name": "Body Splash Delicata",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/e9dc6222dd0a12d799fab0ce.jpg",
+      "description": "Fragrância frutada e delicada, que combina notas adocicadas com um toque leve e festivo, criando um aroma romântico e encantador.",
+      "detail": "Fragrância frutada e delicada, que combina notas adocicadas com um toque leve e festivo, criando um aroma romântico e encantador.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashflora",
+      "name": "Body Splash Flora",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/8a054c086ce5da723157aa65.jpg",
+      "description": "Fragrância floral suave e delicada, com um toque romântico e encantador, ideal para quem aprecia aromas leves e elegantes.",
+      "detail": "Fragrância floral suave e delicada, com um toque romântico e encantador, ideal para quem aprecia aromas leves e elegantes.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashpruna",
+      "name": "Body Splash Pruna",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/cfc2ad36cc593062d3191147.jpg",
+      "description": "Fragrância frutada intensa e misteriosa, com notas marcantes que revelam um aroma exótico e sedutor.",
+      "detail": "Fragrância frutada intensa e misteriosa, com notas marcantes que revelam um aroma exótico e sedutor.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashpurpura",
+      "name": "Body Splash Púrpura",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/87a0e90dadb8baeed85c129e.jpg",
+      "description": "Fragrância frutada e envolvente, com notas adocicadas e cremosas que proporcionam uma sensação aconchegante e sofisticada.",
+      "detail": "Fragrância frutada e envolvente, com notas adocicadas e cremosas que proporcionam uma sensação aconchegante e sofisticada.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashserine",
+      "name": "Body Splash Serine",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "assets/produtos-fichas/d5b0c4dea5689c74d5591641.jpg",
+      "description": "Fragrância floral, com notas delicadas, envolvidas por nuances doces e cremosas de baunilha. Um aroma sofisticado, marcante e envolvente.",
+      "detail": "Fragrância floral, com notas delicadas, envolvidas por nuances doces e cremosas de baunilha. Um aroma sofisticado, marcante e envolvente.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
+      "id": "bodysplashvanilla",
+      "name": "Body Splash Vanilla",
+      "category": "banho",
+      "categoryLabel": "Body Splash",
+      "groups": [
+        "voce"
+      ],
+      "type": "body-splash",
+      "price": 45.0,
+      "available": true,
+      "specialCollection": false,
+      "image": "",
+      "description": "Fragrância doce e cremosa, com nuances acolhedoras e envolventes que trazem uma sensação de conforto e aconchego.",
+      "detail": "Fragrância doce e cremosa, com nuances acolhedoras e envolventes que trazem uma sensação de conforto e aconchego.",
+      "composition": "Álcool de cereais, Essência, Extrato e Água destilada.",
+      "size": "50 ml"
+    },
+    {
       "id": "calendula",
       "name": "Sabonete de Calêndula",
       "category": "sabonetes",
@@ -1153,266 +1315,6 @@ window.MANU = {
       "detail": "Combina a doçura frutada e envolvente do morango com o toque sofisticado do champagne.",
       "composition": "Água destilada, Álcool de cereais, Essência hidrossolúvel de Morango e Champagne, Renex 95.",
       "size": "250 ml"
-    },
-    {
-      "id": "natal-agua-perfumada",
-      "name": "Água perfumada",
-      "category": "casa",
-      "categoryLabel": "Água Perfumada",
-      "groups": [
-        "casa"
-      ],
-      "type": "agua-perfumada",
-      "price": 47.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/7a942a0aa53a74685d3918cb.jpg",
-      "description": "Um toque de perfume para deixar a casa ainda mais acolhedora neste Natal.",
-      "detail": "Um toque de perfume para deixar a casa ainda mais acolhedora neste Natal.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 2
-    },
-    {
-      "id": "natal-caixa-3-sabonetes",
-      "name": "Caixa com 3 sabonetes",
-      "category": "presentes",
-      "categoryLabel": "Kits de sabonetes",
-      "groups": [
-        "presentes"
-      ],
-      "type": "kits-de-sabonetes",
-      "price": 39.9,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/5c1ea185f8e44a15edd3acce.jpg",
-      "description": "Uma seleção de sabonetes artesanais em uma embalagem pronta para presentear.",
-      "detail": "Uma seleção de sabonetes artesanais em uma embalagem pronta para presentear.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 8
-    },
-    {
-      "id": "natal-cartela-arvore",
-      "name": "Sabonete Cartela Árvore",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes",
-      "groups": [
-        "voce"
-      ],
-      "type": "sabonetes",
-      "price": 20.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/83410921c57abdf6b7953b6c.jpg",
-      "description": "Sabonete artesanal em cartela com tema de árvore de Natal.",
-      "detail": "Sabonete artesanal em cartela com tema de árvore de Natal.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 6
-    },
-    {
-      "id": "natal-cartela-biscoito",
-      "name": "Sabonete Cartela Biscoito",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes",
-      "groups": [
-        "voce"
-      ],
-      "type": "sabonetes",
-      "price": 20.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/c7a7df5fd3877175f738905e.jpg",
-      "description": "Sabonete artesanal em cartela com tema de biscoito natalino.",
-      "detail": "Sabonete artesanal em cartela com tema de biscoito natalino.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 7
-    },
-    {
-      "id": "natal-cartela-boneco-neve",
-      "name": "Sabonete Cartela Boneco de Neve",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes",
-      "groups": [
-        "voce"
-      ],
-      "type": "sabonetes",
-      "price": 20.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/0cfbd7869626b8c27e379c74.jpg",
-      "description": "Sabonete artesanal em cartela com tema de boneco de neve.",
-      "detail": "Sabonete artesanal em cartela com tema de boneco de neve.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 5
-    },
-    {
-      "id": "natal-cartela-papai-noel",
-      "name": "Sabonete Cartela Papai Noel",
-      "category": "sabonetes",
-      "categoryLabel": "Sabonetes",
-      "groups": [
-        "voce"
-      ],
-      "type": "sabonetes",
-      "price": 20.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/f188cae12a52107306d38ac1.jpg",
-      "description": "Sabonete artesanal em cartela com tema do Papai Noel.",
-      "detail": "Sabonete artesanal em cartela com tema do Papai Noel.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 4
-    },
-    {
-      "id": "natal-difusor-ambiente",
-      "name": "Difusor de ambiente",
-      "category": "casa",
-      "categoryLabel": "Difusores de Ambiente",
-      "groups": [
-        "casa"
-      ],
-      "type": "difusores-de-ambiente",
-      "price": 95.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/dc5568aea4a8d0a2d19dc890.jpg",
-      "description": "Perfume contínuo para acompanhar os momentos especiais da temporada.",
-      "detail": "Perfume contínuo para acompanhar os momentos especiais da temporada.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 3
-    },
-    {
-      "id": "natal-esfera-sabonetes",
-      "name": "Esfera de sabonetes",
-      "category": "presentes",
-      "categoryLabel": "Kits de sabonetes",
-      "groups": [
-        "presentes"
-      ],
-      "type": "kits-de-sabonetes",
-      "price": null,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/2acbdb8e703d0c1b25944820.jpg",
-      "description": "Uma esfera transparente com mini sabonetes, uma lembrança criativa para o lavabo.",
-      "detail": "Uma esfera transparente com mini sabonetes, uma lembrança criativa para o lavabo.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 13
-    },
-    {
-      "id": "natal-vela-arvore",
-      "name": "Vela Árvore",
-      "category": "casa",
-      "categoryLabel": "Velas",
-      "groups": [
-        "casa"
-      ],
-      "type": "velas",
-      "price": 25.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/564cb0c16b6208abaf05d400.jpg",
-      "description": "Uma peça natalina para compor a decoração ou surpreender alguém especial.",
-      "detail": "Uma peça natalina para compor a decoração ou surpreender alguém especial.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 9
-    },
-    {
-      "id": "natal-vela-biscoito",
-      "name": "Vela Biscoito",
-      "category": "casa",
-      "categoryLabel": "Velas",
-      "groups": [
-        "casa"
-      ],
-      "type": "velas",
-      "price": 25.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/2c86218c996e24d2e9a7cb84.jpg",
-      "description": "Inspirada nos tradicionais biscoitos de Natal.",
-      "detail": "Inspirada nos tradicionais biscoitos de Natal.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 10
-    },
-    {
-      "id": "natal-vela-guirlanda",
-      "name": "Vela Guirlanda",
-      "category": "casa",
-      "categoryLabel": "Velas",
-      "groups": [
-        "casa"
-      ],
-      "type": "velas",
-      "price": 59.9,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/65478ec528e75b943b67fefb.jpg",
-      "description": "Uma guirlanda natalina com vela ao centro, feita para trazer aconchego à decoração.",
-      "detail": "Uma guirlanda natalina com vela ao centro, feita para trazer aconchego à decoração.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 1
-    },
-    {
-      "id": "natal-vela-neve",
-      "name": "Vela Neve",
-      "category": "casa",
-      "categoryLabel": "Velas",
-      "groups": [
-        "casa"
-      ],
-      "type": "velas",
-      "price": 20.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/ba61acccf2d92d60b619e29d.jpg",
-      "description": "Uma vela delicada que completa a coleção de Natal.",
-      "detail": "Uma vela delicada que completa a coleção de Natal.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 12
-    },
-    {
-      "id": "natal-vela-rena",
-      "name": "Vela Rena",
-      "category": "casa",
-      "categoryLabel": "Velas",
-      "groups": [
-        "casa"
-      ],
-      "type": "velas",
-      "price": 25.0,
-      "available": true,
-      "specialCollection": true,
-      "image": "assets/produtos-fichas/dced639c9d954ba4b10feea3.jpg",
-      "description": "Um detalhe delicado e divertido para a decoração natalina.",
-      "detail": "Um detalhe delicado e divertido para a decoração natalina.",
-      "composition": "",
-      "size": "",
-      "collectionName": "Casa do Noel",
-      "collectionOrder": 11
     },
     {
       "id": "oriental100ml",
